@@ -1,0 +1,19 @@
+% Diplomatic & mathematical macros
+\newcommand{\gesperrt}[1]{\emph{#1}}
+\newcommand{\emphasis}[1]{\emph{#1}}
+\newcommand{\terminology}[1]{\textsl{#1}}
+\newcommand{\deutsch}[1]{ [\textsc{#1}]}
+\newcommand{\deutschplain}[1]{\textsc{#1}}
+\newcommand{\name}[1]{\textsc{#1}}
+\newcommand{\leftbracket}{[}
+\newcommand{\rightbracket}{]}
+\newcommand{\linestop}{\nopagebreak\medskip\begin{center}\rule{8em}{0.5pt}\end{center}\medskip}
+\NewDocumentCommand{\satz}{s m}{\IfBooleanTF{#1}{\textsc{#2}\ }{\textsc{\PropWord\ #2.}\ }}
+\NewDocumentCommand{\theorem}{s m}{\IfBooleanTF{#1}{\textsc{#2}\ }{\textsc{Theorem #2.}\ }}
+\NewDocumentCommand{\proposition}{s m}{\IfBooleanTF{#1}{\textsc{#2}\ }{\textsc{Proposition #2.}\ }}
+\newcommand{\range}[1]{\qquad{\scriptstyle(#1)}}
+\newcommand{\tablenumber}[1]{(#1)\quad}
+\newcommand{\unclear}[1]{{\color{Reading}#1}}
+\newcommand{\dbl}[1]{\={#1}}
+\newenvironment{kleindruck}{\par\small}{\par}
+\newenvironment{smallercharacters}{\par\small}{\par}

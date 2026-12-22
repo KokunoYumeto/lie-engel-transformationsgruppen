@@ -1,0 +1,67 @@
+% Continuous setting. A printed folio has a destination in each language.
+\usepackage{needspace,zref-abspage}
+\makeatletter
+\newcommand{\PageFor}[1]{\zref@extractdefault{#1}{abspage}{--}}
+\newcommand{\RecordPage}[1]{\zref@labelbyprops{#1}{abspage}}
+\newcommand{\PrintInfo}[1]{\ignorespaces}
+\newcommand{\PrintSig}[2]{}
+\newmarks\FlowMarks
+\newcommand{\ReadingHead}{%
+  \begingroup\normalfont\footnotesize\sffamily
+  \edef\CurKey{\firstmarks\FlowMarks}%
+  \vbox{\hbox to\textwidth{%
+    \hyperlink{\FrontKey}{\color{FlowBlue}\bfseries\BookName}%
+    \hspace{11pt}\textcolor{FlowInk}{\csname fh@\CurKey\endcsname}%
+    \hfil\hyperlink{\csname fc@\CurKey\endcsname}{\color{FlowBlue}Contents}%
+    \quad\textcolor{FlowInk}{\LangName}%
+    \ifx\Twin\@empty\else\enspace
+      \hyperlink{\Twin\CurKey}{\color{FlowBlue}\bfseries\TwinName\,\(\leftrightarrow\)}%
+    \fi\makebox[32pt][r]{\color{FlowInk}\thepage}}\vskip4.4pt
+    {\color{FlowRule}\hrule height .45pt}}\endgroup}
+\def\ps@readings{\let\@oddhead\ReadingHead\let\@evenhead\ReadingHead
+  \let\@oddfoot\@empty\let\@evenfoot\@empty}
+\newcommand{\ReadBegin}[1]{%
+  \newgeometry{left=#1mm,right=#1mm,top=26mm,bottom=20mm,headheight=16pt,headsep=11pt}%
+  \begingroup\pagestyle{readings}%
+  \def\endcenter{\@endparpenalty\@M\endtrivlist}%
+  \raggedbottom
+  \def\baselinestretch{1.055}\normalsize
+  \setlength{\parskip}{1.2pt plus .2pt}%
+  \setlength{\abovedisplayskip}{7pt plus 2pt minus 1pt}%
+  \setlength{\belowdisplayskip}{7pt plus 2pt minus 1pt}%
+  \setlength{\abovedisplayshortskip}{3pt plus 1pt}%
+  \setlength{\belowdisplayshortskip}{5pt plus 1pt}%
+  \@beginparpenalty=1000 \clubpenalty=8000 \widowpenalty=8000 \displaywidowpenalty=5000
+  \interfootnotelinepenalty=350 \skip\footins=12pt plus 3pt minus 1pt
+  \renewcommand{\footnoterule}{\kern-4pt{\color{FlowRule}\hrule width .25\textwidth height .5pt}\kern3.5pt}%
+  \allowdisplaybreaks[1]\ignorespaces}
+\newcommand{\ReadEnd}{\par\clearpage\endgroup\restoregeometry\pagestyle{empty}}
+\newcommand{\PrintNumber}[2]{%
+ \raisebox{9pt}[0pt][0pt]{\hypertarget{\ThisPrefix#1}{}\RecordPage{\ThisPrefix#1}}%
+ \ifx\Twin\@empty\textcolor{FlowBlue}{#2}%
+ \else\hyperlink{\Twin#1}{\textcolor{FlowBlue}{#2}}\fi}
+\newcommand{\FolioTag}[2]{%
+ \vbox to0pt{%
+    \ifhmode\relax\fi
+    \vskip\TagLift
+    \hbox to0pt{\hss\normalfont\sffamily\fontsize{7.5}{9}\selectfont #2\kern8pt}%
+    \vss}\marks\FlowMarks{#1}}
+\newcommand{\Folio}[4]{%
+ \expandafter\gdef\csname fh@#1\endcsname{#2}%
+ \expandafter\gdef\csname fc@#1\endcsname{#3}%
+ \typeout{PRINT \ThisPrefix#1}%
+ \ifhmode
+   \def\TagLift{-9pt}\vadjust{\FolioTag{#1}{#4}}%
+ \else
+   \def\TagLift{4pt}\FolioTag{#1}{#4}\nobreak
+ \fi\ignorespaces}
+\long\def\PrintNote#1#2#3{%
+ \insert\footins{\reset@font\footnotesize\interlinepenalty\interfootnotelinepenalty
+   \splittopskip\footnotesep \splitmaxdepth\dp\strutbox \floatingpenalty\@MM
+   \hsize\textwidth \@parboxrestore \parindent=1.35em
+   \color@begingroup
+   \noindent\strut\hypertarget{note-\ThisPrefix#1}{}%
+   {\normalfont\scriptsize\sffamily\color{FlowBlue}#2}\enspace
+   \ignorespaces#3\@finalstrut\strutbox\par\color@endgroup}}
+\makeatother
+

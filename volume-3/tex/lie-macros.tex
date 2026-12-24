@@ -17,3 +17,16 @@
 \newcommand{\dbl}[1]{\={#1}}
 \newenvironment{kleindruck}{\par\small}{\par}
 \newenvironment{smallercharacters}{\par\small}{\par}
+
+% ---- misprints: \Sic{key} in the text, \Mis{key}{page}{print}{read}{note} in the list, \Remark{key}{page}{text}
+\newcommand{\SicMark}[1]{\hyperlink{sic-#1}{\textcolor{Ochre}{\raisebox{.72ex}{\scalebox{.62}{$\circ$}}}}}
+\newcommand{\Sic}[1]{\ifmmode\hbox{\SicMark{#1}}\else\SicMark{#1}\fi}
+\newcommand{\MorePage}[1]{\hypertarget{\ThisPrefix#1}{}\RecordPage{\ThisPrefix#1}}
+\newcommand{\Dest}[1]{\hypertarget{#1}{}}
+\newcommand{\ListPage}[1]{\Go{lie-tg-III-de-S-#1}{#1}}
+\newcommand{\Mis}[5]{\par\noindent\begin{minipage}{\linewidth}\vskip 2.5pt\footnotesize\Dest{sic-#1}\parbox[t]{.075\linewidth}{\sffamily\strut\ListPage{#2}}\parbox[t]{.31\linewidth}{\Rag\strut #3\strut}\hspace{.012\linewidth}\parbox[t]{.31\linewidth}{\Rag\strut #4\strut}\hfill\parbox[t]{.27\linewidth}{\Rag\strut #5\strut}\vskip 2.5pt\end{minipage}\par\nointerlineskip\Rule}
+\newcommand{\Remark}[3]{\par\addvspace{7pt}\noindent\begin{minipage}{\linewidth}\small\Dest{sic-#1}\Go{lie-tg-III-en-S-#2}{\sffamily p.~#2}\enspace #3\end{minipage}\par}
+% ---- pages cited in the appendix: \pg{205} English, \dpg{205} German
+\newcommand{\pg}[1]{\Go{lie-tg-III-en-S-#1}{p.~#1}}
+\newcommand{\dpg}[1]{\Go{lie-tg-III-de-S-#1}{p.~#1}}
+\newcommand{\Subhead}[1]{\par\bigskip\Needspace{5\baselineskip}\noindent{\Large\color{Ink}#1}\par\nobreak\medskip}

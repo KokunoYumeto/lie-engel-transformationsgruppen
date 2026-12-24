@@ -1,0 +1,236 @@
+page of the print	printed	read	note	concerns
+VIII	zum Beispiel hat man. für	zum Beispiel hat man für		German only
+XII	Gebände	Gebäude		German only
+XVIII	ein Rolle	eine Rolle		German only
+XX	solche neue Veränderliche $x$ und $y$	solche neue Veränderliche $\mathfrak x$ und $\mathfrak y$	the new variables need letters of their own; these two are ours	German and English
+3	Ordnung. in $x$	Ordnung in $x$		German only
+5	$\alpha_2X_2$	$\alpha_2X_2f$	$f$ is missing	German and English
+13	$-c_2\dfrac{\partial f}{\partial e_1}$	$-e_2\dfrac{\partial f}{\partial e_1}$	in $E_1f$, as in the first row of (2)	German and English
+14	$c_2\dfrac{\partial f}{\partial e_2}+c_3\dfrac{\partial f}{\partial e_3}$	$e_2\dfrac{\partial f}{\partial e_2}+e_3\dfrac{\partial f}{\partial e_3}$	as in the last row of (2)	German and English
+14	$e_1,\ 0,\ -c_3$	$e_1,\ 0,\ -e_3$	second row of (2)	German and English
+24	auf dem Kegel (13)	auf dem Kegelschnitt (13)	(13) is a conic section, cut out on the cone by the plane $e_4=0$	German and English
+29	zuerst 1885 in seinem Archiv	zuerst 1884 in seinem Archiv	corrected by the authors, p. [831]; the reason stands in the note on p. 121	German and English
+34	$x'q',\ x'p'-y'q',\ y'p,\ x'p+y'q'$	$x'q',\ x'p'-y'q',\ y'p',\ x'p'+y'q'$	first line of (3)	German and English
+41	$X_kf=\{\varphi_k(a)+\cdots\}q$; Gruppe $X_1f,X_2f$	$\mathfrak X_kf=\{\varphi_k(a)+\cdots\}q$; Gruppe $\mathfrak X_1f,\mathfrak X_2f$	the group in $y$ alone for $x=a$, as in (6$'$)	German and English
+52	$x_1=x,\ y_1=y$	$x_1=y,\ y_1=x$	the interchange of $x$ and $y$ is meant; corrected by the authors, p. [831]	German and English
+53	nicht verschwindet Die Frage	nicht verschwindet. Die Frage		German only
+55	die Gruppen (E) und (G)	die Differentialgleichungen (E) und (G)	the groups are (A) and (B)	German and English
+57	und und ebenso	und ebenso		German only
+66	die Function $\omega$	die Function $\Omega$	as in $X\varphi=\Omega(\varphi)$	German and English
+67	ygl. Kap. 2	vgl. Kap. 2		German only
+69	$x=\mathrm{const}$, und	$x=\mathrm{const.}$ und		German only
+79	erhalten die Transformation lautet	erhalten; die Transformation lautet		German only
+81	Kristiania 1885	Kristiania 1884	corrected by the authors, p. [831], like the same date on p. 29	German and English
+86	S. 1222 ff,	S. 1222 ff.		German only
+87	$xq+yq$	$xp+yq$	$xq$ stands in the list already	German and English
+93	$(p,\ xyp+y^2p)$	$(p,\ xyp+y^2q)$	as in the line above	German and English
+97	$y_1=\nu x+\mu y+\varrho$	$y_1=\nu x+\pi y+\varrho$	the coefficient of $y$ is a parameter of its own; the letter is ours	German and English
+101	so hinzuzufügen	so hinzufügen		German only
+104	aus (41)	aus [41]	the group [41] is meant	German and English
+110	$xr,\ zr$	$xr,\ yr$	in (3); corrected by the authors, p. [831]	German and English
+111	$\alpha_1\ldots\alpha_r$	$\alpha_1\ldots\alpha_m$	as in (8)	German and English
+116	keine im Endlichen gelegenen Punktfigur	keine im Endlichen gelegene Punktfigur		German only
+118	$zq,\ axp+cyq+\alpha U$; $zq+U,\ xp+\alpha U$; $zq,\ axp+cyq,\ U$	$zq,\ axp+cyq+\alpha U$ $(c\neq0)$; $zq,\ axp+cyq,\ U$ $(c\neq0)$	under VI, first row; corrected by the authors, p. [831]. The second group stands again in the last table	German and English
+119	$\mathfrak{hp}$	$\mathfrak{yp}$	in (6), as on p. 111	German and English
+123	S..205	S. 205		German only
+123	$x',y'\ z'$	$x',y',z'$		German only
+124	$xr;\ yr$	$xr,\ yr$	in [2]; German	German and English
+125	eine $r$-gliedrige	eine $m$-gliedrige	$\mathfrak G_m$ is $m$-term	German and English
+126	$a_{13}$	$\alpha_{13}$	in (4)	German and English
+127	den $\infty^3$ Punkten des Raumes $\mathfrak x, \mathfrak y, \mathfrak z$	den $\infty^3$ Punkten des Raumes $x,y,z$	corrected by the authors, p. [831]	German and English
+127	jeder Curve des Raumes $x,y,z$	jeder Curve des Raumes $\mathfrak x, \mathfrak y, \mathfrak z$	corrected by the authors, p. [831]	German and English
+130	Punkt der $\mathfrak x$-Axe	Punkt der $\mathfrak z$-Axe	$\mathfrak{xr}$ moves the infinitely far point of the $\mathfrak x$-axis	German and English
+135	vorvoraussetzen	voraussetzen		German only
+145	$\lambda(x,z)=\mathrm{const.},\ \mu(y,z)=\mathrm{const.}$	$\lambda(x,y,z)=\mathrm{const.},\ \mu(x,y,z)=\mathrm{const.}$	in general both functions contain $x$ and $y$, as with $x\cos z+y\sin z$	German and English
+148	[1]	[2]	the form numbered [2] on p. 147; so also below in this section	German and English
+151	$m_1,m_2\ldots m_h$ positive ganze Zahlen	$m_1,m_2\ldots m_h$ ganze Zahlen $\geqq0$	zero occurs: on p. 158 the group [15] is counted among the groups [5]	German and English
+152	$c^{\lambda_kz}$	$e^{\lambda_kz}$	as on the right side	German and English
+153	$X_1f=z^2r+\cdots$	$X_2f=z^2r+\cdots$	so named in what follows	German and English
+154	$\ldots\,z^mq,$	$\ldots\,z^mq$	a comma too many in [11]; German	German and English
+154	$rzr$	$r,\ zr$	in [12]; corrected by the authors, p. [831]	German and English
+156	jeder der gefundenen Gruppe	jeder der gefundenen Gruppen		German only
+157	$p\ q,\ xq$	$p,\ q,\ xq$	in [14]; German	German and English
+157	$x=y_0,\ y=y_0$	$x=x_0,\ y=y_0$	the straight line through $x_0,y_0$	German and English
+158	$q+\beta_2r$	$q+\varrho_2r$	as in $p+\rho_1r$	German and English
+160	$\varrho$ und $\sigma$ positive ganze Zahlen	$\varrho$ und $\sigma$ ganze Zahlen $\geqq0$	for $h=1$ one of the two is zero	German and English
+161	$x^\varrho y^\sigma$	$x^\varrho y^\sigma r$	a transformation is meant	German and English
+167	$p,\ q,\ xp-yq,\ yp,\ xp+yq$	$p,\ q,\ xq,\ xp-yq,\ yp,\ xp+yq$	in [26]	German and English
+173	nur dann eine Curvenschaar … invariant lässt, wenn	immer dann eine Curvenschaar … invariant lässt, wenn	the converse of the sentence before, proved on pp. 142 f.	German and English
+173	$\varphi(x,y)=\mathrm{const.}$	$\varphi(x,y,z)=\mathrm{const.}$	twice here; compare p. 142	German and English
+175	$Z_{j1}\ldots Z_{jl}\ (j=1\ldots h)$	$Z_{j1}\ldots Z_{jh}\ (j=1\ldots l)$	as in (32)	German and English
+176	$V_2f=2xp+yq$	$V_2f=xp+\dfrac12yq$	by $[V_1, V_3]=2V_2f$, p. 175	German and English
+177	$x,y;z$	$x,y,z$		German only
+177	$x_{n+1}=\mathrm{const.}$	$x_n=\mathrm{const.}$	three times in this paragraph; the space is $x_1, \dots, x_n$	German and English
+179	die Gruppe der Euklidischen Bewegungen	die Gruppe der Euklidischen Bewegungen und der Aehnlichkeitstransformationen	corrected by the authors, p. [831]	German and English
+179	Transforformationen	Transformationen		German only
+181	imorphe	isomorphe		German only
+182	Kegeschnitt	Kegelschnitt		German only
+184	$a_2$ und $b_2$	$a_2$ und $b_3$	by (1); corrected by the authors, p. [831]	German and English
+189	der Schaar (10)	der Schaar (9)	twice; (10) is the matrix	German and English
+200	$y=\dfrac{y+a_4}{a_5y+a_6}$	$y_1=\dfrac{y+a_4}{a_5y+a_6}$	in (4)	German and English
+201	Grnppe	Gruppe		German only
+212	keine: $p$	keine; $p$		German only
+212	$p,\ q,\ r,\ 2zp+yr,\ xp-yq,\ 2zq+xr,\ xp+yq+zr$	$p,\ q,\ r,\ 2zp+yr,\ xp-yq,\ 2zq+xr$	in (2); $U=xp+yq+zr$ is missing in the six-term group (p. 214, I, 1); corrected by the authors, p. [831]	German and English
+227	durch eine projective Gruppe ähnlich	durch eine projective Transformation ähnlich	one group is transferred to the other by a transformation	German and English
+234	selbt	selbst		German only
+242	$\gamma_3=0,\ \beta_5=0$ und $\alpha_2=\gamma_3=0$	$\gamma_3=-\alpha_2,\ \beta_5=0$ und $\alpha_2=\gamma_3=0$	the first of the three brackets is $zq-\gamma_3p$; compare the next paragraph	German and English
+242	durch Einführung eines neuen $z$ gleich $-1$	durch Einführung eines neuen $y$ gleich $-1$	$\beta_6$ is the coefficient of $q$	German and English
+243	die Grade: $x=z=0$	die Gerade: $x=z=0$		German only
+247	schneiden. bilden	schneiden, bilden		German only
+252	$p_1\,p_4$	$p_1,\ p_4$		German only
+254	so ist ist sie	so ist sie		German only
+256	$S_l+T_i$	$S_i+T_i$	$i=1,2,3$	German and English
+257	$\cdots+\beta_3T_3+\sum\gamma_ip_i$, wo die $\alpha,\beta$	$\cdots+\beta_3T_3+\delta U+\sum\gamma_ip_i$, wo die $\alpha,\beta,\delta$	$U$ belongs to (29); the conclusion stands	German and English
+261	$xq,\ xp-yq,\ yp,\ xp+yq$	$xq,\ xp-yq,\ yp,\ xp+yq+2zr$	the second form; (52) does not contain $xp+yq$	German and English
+270	$\sum_1^n\beta_{j\tau}p_\tau$	$\sum_1^n{}^\tau\beta_{j\tau}p_\tau$	the index of summation is missing	German and English
+273	alle $\alpha_{\mu\nu}$ und $\beta_\nu$	alle $\alpha_{\mu\nu}$ und $\beta_j$	as in the transformations above	German and English
+273	$\sum_1^n\alpha_{\mu\nu\tau}p_\tau$	$\sum_1^n{}^\tau\alpha_{\mu\nu\tau}p_\tau$	the index of summation is missing	German and English
+277	dieser Gruppe (14); mit (14)	dieser Gruppe (17); mit (17)	(14) leaves a point invariant, not a straight line	German and English
+277	von dieser Form führen wir daher	von dieser Form. Führen wir daher		German only
+279	$\sum_1^n{}^\nu\gamma_\tau x_\tau U$	$\sum_1^n{}^\tau\gamma_\tau x_\tau U$	$\tau$ is the index of summation	German and English
+296	Invariantenbegriffs (Math.	Invariantenbegriffs“ (Math.	the closing quotation mark is missing; German	German and English
+299	die $\infty$ Mannigfaltigkeiten	die $\infty^m$ Mannigfaltigkeiten	the exponent is missing; compare p. 298	German and English
+299	$x_1^0\ldots x_n^0$	$x_1^0\ldots x_{n+1}^0$	the space is $R_{n+1}$	German and English
+300	zu sehen, das jede	zu sehen, dass jede		German only
+300	allmeine	allgemeine		German only
+301	übergeführt. werden kann	übergeführt werden kann		German only
+323	$k,\nu=\ldots n$	$k,\nu=1\ldots n$	in (18)	German and English
+326	$\sum_3^{n-1}{}^j\sum_{k+1}^n{}^j\alpha_{kj}S_{kj}$	$\sum_3^{n-1}{}^k\sum_{k+1}^n{}^j\alpha_{kj}S_{kj}$	second line	German and English
+328	$(P_1\overline P_2)$	$(\overline P_1\overline P_2)$	the bar over $P_1$ is missing	German and English
+328	$\cdots+\beta'_{2k}S_{1,2}$	$\cdots+\beta'_{2k}S_{1,2}=0$	second identity (28)	German and English
+330	$(P_2S_{12})=-P_{1j}$; $k>3$	$(P_2S_{12})=-P_1$; $k>2$	in (37), by (27$'$) and (31) with $\beta=0$	German and English
+331	$\sum_1^n{}^j(1-\varepsilon_{kj})\cdots$	$\sum_3^n{}^j(1-\varepsilon_{kj})\cdots$	in both lines	German and English
+333	$P_\nu,\ P_{k\mu}$	$P_\nu,\ S_{k\mu}$	as in the relations that follow	German and English
+336	$-p_2'(x_1'^2+x_2')$	$-p_2'(x_1'^2+x_2'^2)$	last line of (53$'$)	German and English
+338	$p_1\ldots p_n$	$p_1\ldots p_{n-1}$	(55) and (56) contain only these	German and English
+340	jedoch in dem gegenwärtigen Abschnitte noch einmal	jedoch bei andrer Gelegenheit noch einmal	corrected by the authors, p. [831]	German and English
+344	Theor. I, S. 6	Theor. 1, S. 6		German only
+345	Kegel von $n$ Dimensionen	Kegel von $n-1$ Dimensionen	it consists of $\infty^{n-2}$ straight lines	German and English
+350	$(\nu=1\ldots\nu)$	$(\nu=1\ldots n)$	in (5$'$)	German and English
+350	$\alpha'_{\mu i\nu}$	$\alpha'_{\mu ik}$	as in (5$'$)	German and English
+351	$p_\mu,\ x_\mu p_\nu-x_\nu p_\mu,\ \sum x_\tau p_\tau$	$x_\mu p_\nu-x_\nu p_\mu,\ \sum x_\tau p_\tau$	in (7); the transformations (3) are homogeneous and leave the origin of coordinates invariant	German and English
+352	$x_\mu\sum x_\tau p_\tau-p_\mu\sum x_\tau^2$	$2x_\mu\sum x_\tau p_\tau-p_\mu\sum x_\tau^2$	in (IV), as on p. 347	German and English
+362	als complexe Functionen ihrer Argumente	als complexe Grössen	the words of the line above, repeated by mistake	German and English
+363	$x^2+y^2+z^2+1=0$	$x^2+y^2+z^2-1=0$	with $+1$ the real group has two real three-term invariant subgroups	German and English
+379	second line: $xe^{\alpha_kx}\cos\beta_kx\cdot q, \ldots x^{m_k}e^{\alpha_kx}\cos\beta_kx\cdot q$	$xe^{\alpha_kx}\sin\beta_kx\cdot q, \ldots x^{m_k}e^{\alpha_kx}\sin\beta_kx\cdot q$	in [6$''$], as in [5$''$]	German and English
+380	[6$''$]	[5$''$]	the first of the two places; what is said next holds for [6$''$]	German and English
+387	$p_{m+k}$	$p_{m+j}$	second line of (40)	German and English
+388	$ix_{m+1}.\ \ldots$	$ix_{m+1},\ \ldots$	a full stop for a comma	German and English
+389	$\gamma$ von G	$\gamma$ von $G$		German only
+390	$\mathfrak x_1=x_1+\cdots, \quad\mathfrak x_n=x_n+\cdots$	$\mathfrak x_1=x_1+\cdots,\ \ldots,\ \mathfrak x_n=x_n+\cdots$	the dots are missing	German and English
+400	die $r$ linearen partiellen Differentialgleichungen	die $m$ linearen partiellen Differentialgleichungen	in (2), $k=1\cdots m$	German and English
+400	eine $r$-gliedrige Gruppe	eine $m$-gliedrige Gruppe	$k=1\cdots m$ in (6)	German and English
+406	$(k=1,\,2.\,3)$	$(k=1,\,2,\,3)$	in (20)	German and English
+406	$x_1,y,z_1$	$x_1,y_1,z_1$	the index of $y$ is missing	German and English
+407	$X_1f\ldots X_rf$	$X_1f\ldots X_6f$	the group is six-term	German and English
+414	Gleich von vornhein	Gleich von vornherein		German only
+423	der Gruppe (44) gegenüber	der Gruppe (45) gegenüber	(49) belongs to (45); the two groups are similar	German and English
+436	von mehr als drei Punkten	von mehr als zwei Punkten	this is what was to be shown, and what the argument gives	German and English
+442	$\mathfrak x\ldots\mathfrak x_n$	$\mathfrak x_1\ldots\mathfrak x_n$	in (2$'$)	German and English
+444	$x_1\ldots x$	$x_1\ldots x_n$	the last index is missing	German and English
+448	Vorausssetzungen	Voraussetzungen		German only
+459	$\{x-x_0+i(y-y_0)\}e^{it}$	$\{x_0-x+i(y_0-y)\}e^{it}$	in (27); for $t=0$ the right side has to be $x+iy$	German and English
+464	S. 365 ff.	S. 385 ff.	§ 84 begins on p. 385	German and English
+467	die Gruppen (35) und (36)	diese beiden Gruppen	(36) is the number of an equation, and the second group has none	German and English
+475	dreigliedrigen projectiven Gruppe der Ebene	dreigliedrigen projectiven Gruppen der Ebene		German only
+478	auch die Gruppe $\mathfrak g'$	auch die Gruppe $\mathfrak g$	for $\mathfrak g'$ this was just shown	German and English
+478	ein beliebig reelles Linienelement	ein beliebiges reelles Linienelement		German only
+481	nnd	und		German only
+488	$dz-y\,dx$	$dy-z\,dx$	the invariant named above on this page	German and English
+488	$x_\nu=x^{\nu0}$	$x_\nu=x_\nu^0$	the index $\nu$ has slipped upwards	German and English
+496	irgend eine Transformation	irgend eine Transformation unsrer Gruppe	any other transformation would give another expression	German and English
+512	von $G$	von $G'$	(8) and (10) are the transformations of $G'$	German and English
+514	$x_1U_1,\ x_2U_2,\ x_3U_3$	$x_1U,\ x_2U,\ x_3U$	$U=\sum x_\nu p_\nu$, as on p. 391	German and English
+521	Nichteuklischen	Nichteuklidischen		German only
+528	sofort',	sofort,		German only
+538	$y'r$	$y'r'$	first line of (B)	German and English
+539	aligemeiner	allgemeiner		German only
+549	eine $r$-gliedrige Gruppen	eine $r$-gliedrige Gruppe		German only
+550	ein Ergebniss, dass wir	ein Ergebniss, das wir		German only
+550	$S_b$	$S_{(b)}$	the parentheses are missing	German and English
+553	$\left(\dfrac{\partial F_i(\mathfrak x,b)}{\partial b_k}\right]$	$\left[\dfrac{\partial F_i(\mathfrak x,b)}{\partial b_k}\right]$	a parenthesis for a bracket	German and English
+555	$S_{(a+\delta\alpha)}$	$S_{(a+\delta a)}$	$\alpha$ for $a$	German and English
+556	$S_{(\alpha+\delta a)}$	$S_{(a+\delta a)}$	$\alpha$ for $a$	German and English
+557	Durchsichtigksit	Durchsichtigkeit		German only
+559	benachbarte Transformationen	benachbarte Transformation		German only
+560	$\xi_{ji}(x')$	$\xi_{ji}(y)$	the functions are called $y_i$ here	German and English
+570	$T_{(b_0)}$	$T_{(b^0)}$	twice	German and English
+571	mit mit der Schaar	mit der Schaar		German only
+574	$S^2,S^3,\ldots S^{m-1}$	$S,S^2,\ldots S^{m-2}$	as on p. 573	German and English
+579	die $n$ Gleichungen	die $r$ Gleichungen	$k=1\cdots r$	German and English
+580	vvn	von		German only
+584	$\xi_{ki}$	$\zeta_{ki}$	the $\xi$ belong to the $X_kf$	German and English
+584	$\sum_1^r\psi_{jk}(0)\,\zeta_{ji}(x)$	$\sum_1^r{}^j\psi_{jk}(0)\,\zeta_{ji}(x)$	the index of summation is missing	German and English
+584	die $r$ unabhängigen infinitesimalen Transformationen: … von einander unabhängig sind	die $r$ infinitesimalen Transformationen: … von einander unabhängig sind		German only
+592	$\infty^{l_{m+1}}$	$\infty^{l_m+1}$	this gives $l_{m+1}>l_m$	German and English
+602	ausreireichende	ausreichende		German only
+602	der $B_if$	der $\overline B_if$	the $B_if$ are defined only afterwards	German and English
+603	$X_{m+1}\ldots X_r$; $P_{m+1}\ldots P_r$	$X_{m+1}\ldots X_{m+q}$; $P_{m+1}\ldots P_{m+q}$	there are $m+q$ variables $X$ and as many $P$	German and English
+603	$r$ solche nicht verschwindende Constanten	$r$ solche nicht sämmtlich verschwindende Constanten	some of them may vanish	German and English
+611	$\alpha_{jk}(a\ldots a_r)$	$\alpha_{jk}(a_1\ldots a_r)$	in (11)	German and English
+620	$a_{m+1}=a_1^0$	$a_{m+1}=a_{m+1}^0$	in (33), as in (35)	German and English
+623	$\dfrac{\partial\Omega_k}{a_{m+1}}$	$\dfrac{\partial\Omega_k}{\partial a_{m+1}}$	$\partial$ is missing	German and English
+624	$\bar A_{m+r-m}\,\Omega_m=1$	$\bar A_{m+r-m}\,\Omega_{r-m}=1$	there are $r-m$ functions $\Omega$	German and English
+624	$(k=$	$(k=1\ldots r)$	(40) breaks off here at the foot of the page	German and English
+636	$\sum_1^n{}^\tau\xi_{k\nu}$	$\sum_1^n{}^\nu\xi_{k\nu}$	$\nu$ is the index of summation	German and English
+638	einfache transitive Gruppe	einfach transitive Gruppe		German only
+641	$a=a_0$	$a=a^0$	in (10)	German and English
+647	$\sum_{\mathrm I}^r{}^s$	$\sum_1^r{}^s$	in (24)	German and English
+647	der infinitesimalen Transformation: $X_1f\ldots X_rf$	der infinitesimalen Transformationen: $X_1f\ldots X_rf$		German only
+650	$\sum_1^r{}^s c_{jsk}e_j$	$\sum_1^r{}^j c_{jsk}e_j$	in (29$'$)	German and English
+652	$-\lambda_1t_1$	$-\lambda_1t$	as in the line above	German and English
+652	$\ldots-\lambda_rt$	$\ldots,-\lambda_rt$	in (37), right side	German and English
+653	$\dfrac{\partial\delta\omega_k}{\partial t}$	$\dfrac{\partial\delta\bar\omega_k}{\partial t}$	by (38)	German and English
+654	unendliche kleine Grössen	unendlich kleine Grössen		German only
+659	$\sum c_k\xi_{ki}(x)+{1\atop1\cdot2}\sum\cdots$	$\sum e_k\xi_{ki}(x)+\dfrac1{1\cdot2}\sum\cdots$	in (44)	German and English
+669	die Gruppe (1)	die Gruppe (2)	new parameters $a$ are new variables in (2)	German and English
+670	$\sum_1{}^s$; $(i\ k=1\ldots r)$	$\sum_1^r{}^s$; $(i,k=1\ldots r)$	in (9)	German and English
+675	(a. a. S. 224 f.)	(a. a. O. S. 224 f.)		German only
+677	$c_kc_k$	$c_ke_k$	as on the left side	German and English
+678	$(r-1)$-Grades	$(r-1)$-ten Grades		German only
+682	1889, S. 325.	1889, S. 325).	the parenthesis is not closed; German	German and English
+688	$\sum_1^r{}^sc_sX_sf$	$\sum_1^{r-3}{}^sc_sX_sf$	last line of (18)	German and English
+691	$c_{\mu\nu\tau}\,\mathfrak Y_\tau f$	$c_{\mu\nu s}\,\mathfrak Y_sf$	in (20), as in (22)	German and English
+698	die $a$ und $b$	die $a$, $b$ und $c$	compare (30)	German and English
+700	bier	hier		German only
+704	continirliche	continuirliche		German only
+706	$G,\Gamma_1,H_1\ldots H_q$	$G,\Gamma_1,H,H_1\ldots H_q$	$H$ is missing; compare the first series	German and English
+712	$x_1\ldots x_n$	$x_1\ldots x_{r+1}$	as in (34)	German and English
+712	$X_{m+k}\omega_\nu,\ X_{m+k}X_{m+j}\omega_\nu$	$X_{m+k}u_\nu,\ X_{m+k}X_{m+j}u_\nu$	as in (40)	German and English
+716	in der. Zusammensetzung	in der Zusammensetzung		German only
+718	(in den Fällen (44) für $c=1$ und (47))	(in den Fällen (44) für $c=1$ und (46))	in (46) all transformations are interchangeable; (47) has just been named	German and English
+733	in der $G_4$ invariant	in der $G_5$ invariant	as at the end of the paragraph	German and English
+736	$(X_1X_2)=\cdots,\ (X_2X_3)=\cdots$	$(\overline X_1X_2)=\cdots,\ (X_2\overline X_3)=\cdots$	in both formulas; in the second line of the first also $\gamma_1,\gamma_2$ for $\beta_1,\beta_2$, by (75)	German and English
+736	zwischen $X_1f,\ X_2f,\ \overline X_3f$; $\bigl((X_1X_3)X_2\bigr)$	zwischen $\overline X_1f,\ X_2f,\ \overline X_3f$; $\bigl((\overline X_1\overline X_3)X_2\bigr)$	bars are missing, as the next sentence shows	German and English
+744	fünf- und sechsgliedrigen Untergruppen	fünf- und sechsgliedrigen Gruppen	the groups themselves are meant	German and English
+750	paarweise zn einander	paarweise zu einander		German only
+750	einfach trausitive	einfach transitive		German only
+751	eine neue einfache transitive	eine neue einfach transitive		German only
+754	der Differentialvarianten	der Differentialinvarianten		German only
+755	$\dfrac{\partial^2F}{\partial x_k\partial u_k}$	$\dfrac{\partial^2F}{\partial y_k\partial u_k}$	the result contains only the $x$	German and English
+758	auch nicht meroedrisch isomorph	meroedrisch isomorph	the other case has been settled in the preceding paragraph	German and English
+762	erzeugf	erzeugt		German only
+767	$G,\Gamma_1\ H,H_1\ldots$	$G,\Gamma_1,H,H_1\ldots$	a comma is missing	German and English
+770	Begründnng	Begründung		German only
+773	$\mathfrak G$ruppen	Gruppen		German only
+775	$(r-2)$-gliedrig ist	höchstens $(r-2)$-gliedrig ist	as stated above on p. 774	German and English
+777	einer $r$-gliedrige Gruppe	einer $r$-gliedrigen Gruppe		German only
+781	daher auf Form	daher auf die Form		German only
+785	positiven ganzen Zahlen $\geqq0$	positiven ganzen Zahlen $>0$	the sum of $n+1$ ones also drops out, since it belongs to the identity	German and English
+786	ganze Zahl $>0$	ganze Zahl $>1$	for $n=1$ the surface is the plane itself	German and English
+788	$N=k(2n-k+3)$	$N=\dfrac12(n-k+1)(n+k+2)$	the printed expression, multiplied by $\dfrac12$, results from this when $k$ is replaced by $n-k+1$	German and English
+790	die $c_k$ als Functionen der $a$ betrachtet	die $c_k$ als Functionen der $b$ betrachtet	see (42)	German and English
+813	die Gruppe aller Transformationen des $R_n$	die Gruppe aller Translationen des $R_n$	compare p. 815	German and English
+814	$\dfrac{\partial F_1}{\partial x_1}$	$\dfrac{\partial F}{\partial x_1}$	there is only one function $F$	German and English
+817	Nickteukl.	Nichteukl.		German only
+817	II, 354	III, 354	the arc element is treated in Vol. III	German and English
+818	einfach für $n\neq3$	einfach für $n>2$	Theorem 29, p. 357	German and English
+818	Differentialvarianten	Differentialinvarianten		German only
+820	m. paarw. inf. Trf.	m. paarw. inv. Trf.		German only
+820	Best. d. ausgez. Fctgr. dieser Fctgr.	Best. d. ausgez. Fct. dieser Fctgr.	see II, 347; German	German and English
+820	v. r. unabh. Fct.	v. $r$ unabh. Fct.		German only
+821	$a_{jk}(a)$	$\alpha_{jk}(a)$	see III, 581	German and English
+823	ihre Defin. II. 470	ihre Defin. II, 470	a full stop for a comma; German	German and English
+823	annimmt I 480 f.	annimmt I, 480 f.	a comma is missing; German	German and English
+826	d. e. einf. Trf.	d. e. inf. Trf.		German only
+827	D. Trf. e. $r$-gl. Gr. sind vert.	Wann sind d. Trf. e. $r$-gl. Gr. vert.	they are interchangeable if and only if all $[X_i, X_k]$ vanish	German and English

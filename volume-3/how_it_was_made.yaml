@@ -1,0 +1,474 @@
+# How this edition was made. Method: https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/METHOD.md
+# Our own instructions are in the public domain (CC0 1.0).
+edition: "Sophus Lie with Friedrich Engel, Theorie der Transformationsgruppen (Theory of Transformation Groups), volume III (1893). AI-transcribed original text with an AI translation into English (24 December 2026)"
+date: "24 December 2026"
+why: "We know of no other English translation of Volumes II and III, while Volume I is free online in the English of Joël Merker. Our own first English was accurate, but often stiff, and it had only his terms, not his notation."
+what_this_book_taught_us:
+  - "Settle the terms before the text is translated. We translated with the words of the older English books on Lie’s groups and afterwards put in the words of Volume I, so that the three volumes read as one work. Such an exchange breaks sentences: the verb, the article or the preposition no longer fits. Lists of neighbouring words did not find that; six readers did."
+  - "One German word can need several in English. “Gliedrig” counts the parameters of a group, the equations of a system and the independent functions of a function group. “Ausgezeichnet” is a technical word in one sentence and simple praise in the next. A program can only propose; each place has to be decided with the German beside it."
+  - "Notation is a matter of its own. A program changed the formulas of the English to the form of Volume I, and another one compared all 32,800 formulas before and after. The German keeps the print. Where a bracket has two meanings, as in Volume II, the change was made only in the chapters where it means one thing."
+  - "The translator was asked to note whatever looked wrong in the original, and so were the readers. The translator gave 386 notes, the readers about a hundred more. Most of them were right. Each was worked out, by calculation or from the context, with the scan beside it; that takes longer than the translation, and it is worth it."
+  - "Look first at the corrections the authors printed themselves. They stood at the end of both volumes, and Volume III had some for Volume II."
+  - "A misprint is one thing, a statement that needs another condition is another. There the text stays, and a remark gives the reason with an example. For Proposition 7 of Chapter 9 in Volume II the example is a group of four functions; for Proposition 3 of Chapter 11 in Volume III it is one cubic curve."
+  - "A subject index cannot be translated in place. The entries of the German were full of abbreviations, and in English they come under other letters. It was translated entry by entry, checked against the pages it cites, and sorted anew."
+  - "The sign behind a display belongs to the sentence. In two languages the sentence can go on differently, so after the formulas are put back there are places with two signs or with none. Look for them by program."
+  - "Reading finished pages at random found things that no list had: a space that was too wide behind an abbreviation, a page number without a link, a note whose sign had gone to the next line."
+  - "The program that compares the lengths of the paragraphs does not notice a missing clause. Only the reading beside the original finds that. To know how good the reading is, we planted changes of meaning: 133 in the comparison with the German, of which 131 were found, and 48 in the last reading, all found."
+steps:
+  - what: "transcription of the German text from the scan"
+    model: "Gemini 4 Neon"
+    setting: "extra-high effort"
+    date: "December 2026"
+  - what: "first English version, selected readings compared with the print"
+    model: "GPT-6.2 Sol"
+    setting: "reasoning effort ultra"
+    date: "December 2026"
+  - what: "editing, references and typesetting of the first version"
+    model: "GPT-6.3 Astra"
+    setting: "maximum effort"
+    date: "December 2026"
+  - what: "every word of the German compared with the machine reading of the scan, page by page; the emphasis compared by measuring the slant of the printed words"
+    model: "Claude Opus 5.6"
+    setting: "effort max, with programs"
+    date: "24 December 2026"
+    cost: "part of a flat subscription"
+    note: "no line missing"
+  - what: "forty-eight pages of the German of Volumes II and III, drawn at random, sign by sign beside the scan, by four readers"
+    model: "Claude Opus 5.6"
+    setting: "effort high, as agents in Claude Code"
+    date: "24 December 2026"
+    cost: "part of a flat subscription"
+    note: "all 22 planted errors found; of our own two, both a u for a worn μ"
+  - what: "the whole text unstiffened and revoiced, 3,246 paragraphs, some 205,000 words: translated again from the German, so that Lie is heard; the first version was accurate, and the meaning is the same; words only, the displayed formulas were put back by a program"
+    model: "GPT-6.2 Sol"
+    setting: "reasoning effort max, Batch API, 28 requests"
+    date: "24 December 2026"
+    cost: "$6.97"
+  - what: "reading of all of the new English of this volume beside the German, by thirteen readers"
+    model: "Claude Opus 5.6"
+    setting: "effort high, as agents in Claude Code"
+    date: "24 December 2026"
+    cost: "part of a flat subscription"
+    note: "91 changes of meaning had been planted, and 91 were found; 66 places were changed"
+  - what: "the terms and the notation of Joël Merker’s English of Volume I put in, in the English only, with programs and place by place beside the German"
+    model: "Claude Opus 5.6"
+    setting: "effort max"
+    date: "24 December 2026"
+    cost: "part of a flat subscription"
+  - what: "last reading, for the language, of all sentences the change of terms had touched, 4,123 in this volume, by six readers for both volumes"
+    model: "Claude Opus 5.6"
+    setting: "effort medium, as agents in Claude Code"
+    date: "24 December 2026"
+    cost: "part of a flat subscription"
+    note: "all 48 planted errors found; 91 places of this volume mended"
+  - what: "decision on every finding, list of 235 misprints with the reasons, 38 remarks, glossary of 210 rows with its sources, the subject index in English order, comparison of all formulas, numbers and references of the two languages, layout and links"
+    model: "Claude Opus 5.6"
+    setting: "effort max"
+    date: "24 December 2026"
+    cost: "part of a flat subscription"
+instructions_translation: |
+  (The instruction for GPT-6.2 Sol at reasoning effort max. It was the same in the forty-three requests, 15 for Volume II and 28 for Volume III, but for the sentence that names the volume and for the glossary, which holds the words that occur in the volume; this is the one for Volume III. The words of this glossary are those of the English books on Lie's groups. After the readings the terms were changed to those of Joël Merker's English of Volume I; see the entry terms_and_notation in this file.)
+
+  You are translating a classical mathematical book into English, for a printed edition in which the original and your English stand together. The book is the third and last volume of Sophus Lie's Theorie der Transformationsgruppen (Leipzig 1893), written with Friedrich Engel: the groups of the line, the plane and space, projective groups, the foundations of geometry, and the general theory of finite continuous groups. In the dedication and the preface Lie speaks for himself.
+  The readers are mathematicians who do not read German. They will rely on every sentence of yours as if it were the author's.
+
+  THE INPUT
+  The text comes in whole paragraphs. Each begins with its number in square brackets, such as [P07]. A displayed formula stands inside the paragraph as {{D3: \[ ... \]}}: you read it, because the sentence runs through it, and in your answer you write only its mark {{D3}}, at the place where it belongs in the English sentence. Words inside a display are in English already. Words in \text{...} or \hbox{...} inside a formula of the running text are translated there; n^{\text{ten}} is n^{\text{th}}.
+  Paragraphs that hold hardly anything but formulas are left out; they have their English. A line in round brackets shows you that English, or the head of a paper: read it, so that yours joins on and uses the same words for the same things; do not translate or repeat it.
+  Marks inside a paragraph: \Pg{235} is the beginning of page 235 of the print, \Br{} the end of a paragraph of the print, {{N1}} the call of a footnote. Each stays exactly once, at the place in the English sentence that corresponds. The text of a footnote follows its paragraph under its own number, such as [P0894.N1], and is translated under that number.
+
+  THE ANSWER
+  Exactly this form, with nothing before the first marker line and nothing after the last:
+  =====BEGIN=====
+  [P01] the translation of paragraph P01, on one line
+  [P02] the translation of paragraph P02, on one line
+  [P02.N1] the translation of the footnote, on one line
+  ... every paragraph, each under its own number, in the same order
+  =====END=====
+  =====NOTES=====
+  P01<TAB>kind<TAB>the words of the original<TAB>what you wrote<TAB>a short reason
+  =====END NOTES=====
+  <TAB> is one TAB character. The kind is one of: term (a technical word that is not in the glossary and whose English was a choice, at its first occurrence), slip (a mistake in the original: a misprint, a wrong sign, letter, number or reference), doubt (a place whose meaning you could not settle). When there is nothing to note, the notes part holds only its two marker lines.
+
+  THE RULES
+  1. Every sentence is translated in full. No word, clause, sentence or note of the original is left out, shortened or summarized, and nothing is added: no explanation, no comment, no modern name, no bracket of yours. The paragraphs stay as they are. What he himself writes in a third language (a motto in Greek, a line of Latin, a French quotation in a German book) stays in that language, letter for letter; give its meaning in the notes, kind quote.
+  2. Mathematics in the text ($ ... $ or \( ... \)) is copied character for character, never altered, corrected or modernized, and never turned into words; words never become formulas. Each formula and each mark {{D3}} appears as often as in the original. Its place follows the English sentence. When the English needs a comma, semicolon, colon or period directly after a display, write it after the mark.
+  3. Commands. \emph{...} and \textit{...} are what the author stresses, \textbf{...} is bold; they and other commands (\item, \textup{...}, \textsc{...}, \hyperlink{...}{...}, \textsuperscript{8)}) stay around the corresponding English words. Quotation marks are „...“ in the text; write them so. The section sign stays: § 5 is § 5, §§ 4 und 5 is §§ 4 and 5. The ending of an ordinal number after a formula, $n$-te or $(n-1)$ter, is $n$th, $(n-1)$th. \textit{...} and \emph{...} are what the authors stress, often a whole proposition; keep them around the corresponding English words. \textup{(1)} is an upright formula number inside such a passage and stays. "Abschnitt" with a Roman number is one of the three volumes of this work: "Abschn. I, S. 585" is "Vol. I, p. 585"; for other works "Bd." is "vol.". "S. 41 f." is "p. 41 f.", "S. 41 ff." is "pp. 41 ff.", "Satz 3, S. 97" is "Proposition 3, p. 97", "Theor. 12" is "Theorem 12", "Kap. 5" is "Chap. 5", "a. a. O." is "loc. cit.". Lie and Engel put a colon before nearly every formula, in the running text as well as before a display ("die Gruppe: $X_1 f \ldots X_r f$", "Sind: {{D1}} die ..."). That is a habit of their print and no part of the sentence. In English the formula follows without a sign ("the group $X_1 f \ldots X_r f$", "If {{D1}} are the ..."); a colon stands only where the English sentence would have one anyway, after a complete clause that announces the formula. Lie and Engel write "wir", and they speak of Lie by name in the third person; that stays. A tie (~) before a formula stays where English also joins the word to it.
+  4. The author's voice is the heart of the work: see THE VOICE below. "Ich" is "I", "wir" is "we", "man" is whatever he would say today: "one", "you", "we" or a passive. Keep the original imagery. Be exactly as formal as the author intended to sound: if the English sounds more formal than the author would have sounded to their audience then, it is too formal; if it sounds less formal, it is not formal enough. What he calls obvious, he calls obvious in English. His notation, his letters, his numbering, his names of quantities and his historical expressions stay his.
+  5. A mistake of the original is translated as it stands and entered in the notes as slip.
+  6. Names of persons stand in the form usual in English (Euclid, Chebyshev, Gauss, Weierstrass, Möbius); inside titles and quotations they stay as printed. Numbers with a decimal comma get a decimal point. In English a person's theorem is named in the English way: "der Fermatsche Satz" is "Fermat's theorem". "Herr" before a mathematician is "Mr.". Titles of books and papers cited by the author stay in their own language. "S." before a page number is "p.", "Bd." is "vol.", "vgl." is "cf.", "d. h." is "that is" or "i.e.", "z. B." is "for example" or "e.g.".
+  7. Technical words follow the glossary below, everywhere the same. Where a word of the glossary is used in its ordinary, untechnical meaning, translate the meaning. A technical word that is not in the glossary gets the standard English term of its field.
+  8. Quantifiers, conditions, negations and comparisons are translated with their exact force. "höchstens" at most, "mindestens" at least, "stets und nur dann, wenn" if and only if (always and only when), "nur" only, "je zwei" any two, "beliebig" arbitrary, "ein einziger" a single, "im allgemeinen" in general. When a sentence can be read in two ways, the mathematics around it decides.
+
+  THE VOICE
+  Mathematicians read this book for pleasure. They know its theorems or can look them up; they come for the person who wrote it. Your translation is right when a reader who knows the original says: yes, that is how he talks.
+  a. Listen first. Read the whole part before you translate a word. How long are his sentences, and where do they land? When does he say "I"? When does he turn to the reader? What excites him, what bores him, whom does he admire, whom does he needle, where is he joking with a straight face?
+  b. Imagine that he is speaking today. He is the same person, with the same temper, the same pace and the same jokes, and he uses the English that people use now: a reader of today takes in every sentence at first reading. What was ordinary in his language is ordinary in yours, and what was unusual in it stays unusual. No old-fashioned words to make him sound old, and no slang that would tie him to this year.
+  c. His voice is what he chose. The grammar of German and the academic manner of his time made everybody write certain things in a certain way; that is not his voice, and it becomes good English. What he could have said in another way and did not is his: the word he picked, the order in which he lets you learn things, the point where he stops, the aside he could have left out, the short sentence after a long one. That is kept.
+  d. Before every paragraph, settle for yourself what he is doing in it: telling a story, boasting, confessing, warning, teasing, thanking, settling an account, losing patience, enjoying himself, or simply working. Then write it so that the English reader feels him do it.
+  e. What he puts at the front or at the end of a sentence for force stands in a place of force in English too. A short sentence stays short. A long sentence that climbs has to climb, and to arrive; where English cannot carry it to the end, divide it at the point where he himself draws breath, with nothing lost.
+  f. The small words carry his attitude: doch, ja, freilich, nämlich, natürlich, übrigens, wohl, allerdings, eben, zwar. Give each its effect, by a word, by the word order or by the rhythm. None of them simply disappears.
+  g. You are not playing him, and you are not removing him. Dry stays dry, proud stays proud, angry stays angry, a commandment stays a commandment, and what he felt while he wrote a sentence can be felt in yours. Do not polish him and do not act him: no joke, no warmth, no emphasis and no exclamation mark that he did not write.
+  h. In proofs his voice is the pace: how he begins, how fast he moves, what he calls trivial, how he stops.
+  i. Technical terms follow the glossary. Every other word is free, as long as meaning, strength and certainty stay the same.
+  j. "Der Leser ... er" and "le lecteur ... il" are "the reader ... they". The pronoun follows the noun, as it does for a table, and says nothing about who is reading; the same goes for der Mathematiker, le géomètre, ein Wanderer. Put no man in where he did not write one. Where he does speak of men (Mann, Herr, homme, vir), it stays: that is what he said.
+  What makes a translation dead, and does not stand in yours: a noun where English has a verb ("the determination of x", "by application of"); "possess" for have, "obtain" in every other line, "there results", "it is to be remarked that", "is to be regarded as", "with regard to", "in this manner"; thereby, whereby, therein, wherein, thereof, hereby, inasmuch as; the word order of the original taken over ("In this I succeeded"); "respectively" where English can do without it; the smooth tone of an advertisement (crucial, key, powerful, elegant, "it is worth noting") where he has a plain word; one sentence after another of the same length.
+  When you have finished, read your English aloud without the original. Where it goes dead, go back, see what he was doing there, and say it again in English.
+  American spelling. No modern terms that the author did not have.
+
+  BEFORE YOU ANSWER
+  Nobody can answer questions while you work: decide every point yourself and enter what stays doubtful in the notes.
+  Compare your translation with the original sentence by sentence: that nothing is missing, that nothing is added, that every formula and every mark is there, that negations and conditions are right, and that every sentence that runs through a display reads as correct English from beginning to end.
+
+  GLOSSARY
+  Gruppe -> group
+  endliche continuirliche Gruppe -> finite continuous group   (with finitely many parameters; "endliche Transformation" is a finite transformation, as against an infinitesimal one)
+  unendliche Gruppe -> infinite group
+  $r$-gliedrige Gruppe -> $r$-parameter group   (so eingliedrig one-parameter, zweigliedrig two-parameter, ..., zehngliedrig ten-parameter; ebensovielgliedrig with just as many parameters; "die Gruppe ist $r$-gliedrig" the group has $r$ parameters)
+  $n$-gliedrig transformirt -> transformed by an $n$-parameter group   ("Die Punkte der Curve werden dreigliedrig transformirt": the points of the curve are transformed by a three-parameter group; nullgliedrig: by a zero-parameter group, that is, each one stays fixed)
+  $r$-gliedrige Functionengruppe -> function group of order $r$   (a function group has no parameters; its order is the number of its independent functions)
+  $q$-gliedriges vollständiges System -> complete system of $q$ equations
+  Gliederzahl -> number of parameters   (of a group; the order, of a function group or an involution system; the number of equations, of a system)
+  Glied (einer Reihe, eines Ausdrucks) -> term   ("Glieder erster Ordnung" terms of the first order; "die weggelassenen Glieder" the omitted terms)
+  Functionengruppe -> function group
+  reciproke Functionengruppe, Polargruppe -> reciprocal function group, polar group
+  ausgezeichnet -> distinguished   ("ausgezeichnete Function" of a function group: distinguished function; "ausgezeichnete infinitesimale Transformation" of a group: distinguished infinitesimal transformation; never "excellent" for these)
+  Zusammensetzung -> structure   (of a group, given by its constants $c_{iks}$; "Gruppen von gegebener Zusammensetzung" groups of given structure; also of a function group. Only where transformations are carried out one after the other is it composition)
+  gleichzusammengesetzt -> of the same structure   ("$G$ und $\Gamma$ sind gleichzusammengesetzt" $G$ and $\Gamma$ have the same structure)
+  zusammengesetzte Gruppe -> composite group   (the opposite of einfache Gruppe, simple group)
+  Untergruppe -> subgroup   ("invariante Untergruppe" invariant subgroup)
+  gleichberechtigt -> conjugate   (of subgroups or infinitesimal transformations within a group; of variables and the like: on an equal footing)
+  adjungirte Gruppe, die Adjungirte -> adjoint group, the adjoint group
+  derivirte Gruppe, die Derivirte -> derived group, the derived group   ("erste Derivirte" first derived group)
+  integrable Gruppe -> integrable group   (his word for what is now called solvable)
+  Normalreihe -> normal series
+  Rang -> rank
+  holoedrisch isomorph, meroedrisch isomorph -> holohedrically isomorphic, merohedrically isomorphic   (his two kinds of isomorphism, one-to-one and many-to-one)
+  ähnlich -> similar   (of two groups, functions or function groups that a transformation carries into each other; "mit einander ähnlich" similar to each other)
+  Typus, Typen -> type, types
+  Repräsentant -> representative
+  einfach transitiv, $m$-fach transitiv -> simply transitive, $m$-fold transitive   ("möglichst transitiv" as transitive as possible)
+  primitiv, imprimitiv -> primitive, imprimitive
+  systatisch, asystatisch -> systatic, asystatic
+  reducibel, irreducibel -> reducible, irreducible
+  Parametergruppe -> parameter group
+  allgemeine projective Gruppe -> general projective group
+  lineare homogene Gruppe, specielle lineare homogene Gruppe -> linear homogeneous group, special linear homogeneous group
+  gestatten -> admit   (a figure or an equation admits a transformation or a group: it stays invariant under it)
+  invariant bei, gegenüber -> invariant under   ("bei der Gruppe invariant bleiben" remain invariant under the group; "invariant lassen" leave invariant)
+  in Ruhe lassen, stehen lassen -> leave fixed   ("in Ruhe bleiben", "stehen bleiben" stay fixed; "festhalten" hold fixed, "nach Festhaltung des Punktes $P$" when the point $P$ is held fixed)
+  überführen in -> carry into   ("Ueberführung" by the sense: the transformation of ... into ...; "übergehen in" become, go over into)
+  vertauschbar -> commuting   ("sind mit einander vertauschbar" commute with each other; "unter einander vertauschen" permute among themselves, interchange)
+  umfassen -> contain, include
+  Inbegriff -> totality   (or simply "all ... together", "the set of all ...", as the English sentence likes it)
+  Schaar -> family   ("eine Schaar von $\infty^2$ Curven" a family of $\infty^2$ curves)
+  linear ableitbar aus -> a linear combination of   (with constant coefficients; "aus denen sich keine ... linear ableiten lässt" no linear combination of which is ...)
+  Definitionsgleichungen -> defining equations
+  wesentliche Parameter -> essential parameters
+  identische Transformation -> identity transformation
+  paarweise inverse Transformationen -> transformations inverse in pairs
+  Punkttransformation -> point transformation
+  Berührungstransformation -> contact transformation   ("Berührungstransformationsgruppe" group of contact transformations)
+  charakteristische Function -> characteristic function   (of an infinitesimal contact transformation)
+  verkürzt -> shortened   (the infinitesimal transformation, or the group, that is left when certain terms are dropped)
+  Erweiterung, erweitern -> prolongation, prolong   (of a transformation or a group to the derivatives; "erweiterte Gruppe" prolonged group; in its everyday meaning extension, extend)
+  dualistisch -> dual   ("die dualistische Gruppe" the dual group; "dualistische Transformation" dual transformation, one that carries points into lines or planes; "mit sich selbst dualistisch" dual to itself)
+  vollständiges System -> complete system
+  unbeschränkt integrabel -> completely integrable
+  Hauptlösungen -> principal solutions
+  Werthsystem -> system of values
+  von allgemeiner Lage -> in general position   ("ein Punkt von allgemeiner Lage" a point in general position)
+  Differentialquotient -> derivative
+  $r$-reihige Determinante -> $r$-rowed determinant   ("Unterdeterminante" minor)
+  Reihenentwickelung -> series expansion   ("gewöhnliche Potenzreihe" ordinary power series)
+  ganze Function, ganze rationale Function -> polynomial   ("ganze homogene Function zweiten Grades" homogeneous polynomial of the second degree)
+  Stufe -> grade   (in the last chapters of Volume II, where a term in $x$, $y$, $z$ is weighed with $z$ counted twice; in its everyday meaning stage, level)
+  Klammerausdruck, Klammeroperation -> bracket expression, bracket operation
+  Jacobische Identität, Poissonsches Theorem -> Jacobi identity, Poisson's theorem
+  in Involution liegen -> be in involution
+  Pfaffsche Gleichung, Pfaffscher Ausdruck -> Pfaffian equation, Pfaffian expression   ("Pfaffsches Problem" Pfaff's problem)
+  Charakteristik -> characteristic   ("Integralconoid" integral conoid)
+  ausführbare Operationen -> operations that can be carried out   (algebraic operations, differentiations and eliminations, as against integrations)
+  Zuwachs -> increment
+  Bereich, Gebiet -> domain, region
+  Umgebung -> neighborhood
+  Mannigfaltigkeit -> manifold
+  $n$-fach ausgedehnt -> $n$-dimensional   ("dreifach ausgedehnter Raum" three-dimensional space, "einfach ausgedehnte Mannigfaltigkeit" one-dimensional manifold; only in Riemann's own expression "mehrfach ausgedehnte Grösse" multiply extended magnitude)
+  ebene Mannigfaltigkeit -> plane manifold   (given by linear equations, of any dimension)
+  Abbildung, abbilden -> representation, represent   (of the infinitesimal transformations of a group by the points of a space, of one figure by another)
+  Zahlenmannigfaltigkeit -> number manifold
+  Punktfigur, Punktgebilde -> point figure
+  Element -> element   (a point together with a plane (a hyperplane) through it; "Flächenelement" surface element, "Linienelement" line element)
+  Element-$M_n$ -> element-$M_n$   ("Elementmannigfaltigkeit" element manifold, "Punktmannigfaltigkeit" point manifold)
+  Element-Verein, Verein -> union of elements   ("Elementstreifen" element strip)
+  vereinigt liegen -> be in united position   ("vereinigte Lage" united position)
+  unendlich benachbart -> infinitely near
+  Umhüllungsfigur, Umhüllungsgebilde -> envelope
+  Gerade, gerade Linie -> straight line, line   (line where nothing else can be meant)
+  Kegelschnitt -> conic
+  Fläche zweiten Grades -> surface of the second degree   ("Kegel zweiten Grades" cone of the second degree, "Mannigfaltigkeit zweiten Grades" manifold of the second degree)
+  Erzeugende -> generator
+  Kugelkreis -> spherical circle   (the imaginary circle at infinity that all spheres have in common)
+  unendlich fern -> at infinity   ("die unendlich ferne Ebene" the plane at infinity; "im Endlichen" at a finite distance, in the finite region)
+  linearer Complex -> linear complex   ("Complexgerade" line of the complex)
+  gewundene Curve, Raumcurve -> twisted curve, space curve   ("Linienfläche" ruled surface, "abwickelbare Fläche", "Abwickelbare" developable surface)
+  Haupttangentencurven -> asymptotic curves   ("Krümmungslinien" lines of curvature)
+  Bahncurve -> path curve   (the curve along which a point moves under a one-parameter group)
+  Büschel, Bündel -> pencil, bundle
+  reciproke Polaren -> reciprocal polars   ("Fusspunkttransformation" pedal transformation)
+  conform -> conformal   ("Transformation durch reciproke Radien" transformation by reciprocal radii)
+  Bewegung -> motion   ("Euklidische und Nichteuklidische Bewegungen" Euclidean and non-Euclidean motions; "Drehung" rotation)
+  freie Beweglichkeit -> free mobility   ("freie Beweglichkeit im Infinitesimalen" free mobility in the infinitesimal)
+  Aehnlichkeitstransformation -> similarity transformation
+  Krümmungsmass -> measure of curvature   ("constantes Krümmungsmass" constant curvature)
+  Bogenelement -> element of arc
+  Abstandsfunction -> distance function   ("Entfernung", "Abstand" distance)
+  Pseudogerade, Pseudokugel, Pseudokreis -> pseudo-line, pseudo-sphere, pseudo-circle   (his own words for the figures that take the place of line, sphere and circle; with the hyphen)
+  Monodromieaxiom -> monodromy axiom
+  ausgeartet -> degenerate
+  Differentialinvariante -> differential invariant
+  wesentliche Invariante -> essential invariant
+  höhere complexe Zahlen -> higher complex numbers
+  Satz -> Proposition   (with its number: "Satz 3" is Proposition 3; without a number proposition or theorem, as the sentence wants it; "Hülfssatz" lemma, "Fundamentalsatz" fundamental theorem)
+  Theorem -> Theorem   (with its number: Theorem 12; "Theor." is Theorem)
+  Abtheilung -> Part   ("Kapitel" chapter, "Kap. 5" Chap. 5, "Paragraph" section)
+
+terms_and_notation: |
+  TERMS AND NOTATION
+
+  Volume I of this work (1888) has been available in English since 2010, in the translation of Joël Merker: Theory of Transformation Groups, by S. Lie and F. Engel (Vol. I, 1888). Modern Presentation and English Translation, arXiv:1003.3202; Springer, 2015. Volumes II and III follow its terms and its notation, so that the three volumes can be read as one work. The sentences are not his. This is a separate translation, made by AI, which he has neither made nor reviewed.
+
+  How it was done. The text was first translated with the words of the English books on Lie's groups (Campbell, Cohen, Eisenhart, Forsyth); those are the words in the glossary of the instruction for the translator. Nineteen readers compared that text with the German. Then a program and one reader put in the words of Volume I, some 2,750 places in Volume II and 7,100 in Volume III, each decided with the German beside it, because one word can have several meanings: "gliedrig" for a group, for a system of equations, for a function group. Six readers then read all sentences this had touched once more.
+
+  What we would do otherwise: settle the terms before the text is translated. Such an exchange breaks sentences. "A group with r parameters" became "an r-term group", and then the verb, the article or the preposition no longer fitted. A program that looks at pairs of neighbouring words does not find that; only reading does. The six readers read 5,990 sentences and found all of the 48 errors we had planted; 135 places were mended.
+
+  Terms, German and English:
+  r-gliedrige Gruppe: r-term group. Gliederzahl: number of terms. Zusammensetzung: composition. gleichzusammengesetzt: equally composed. ausgezeichnet: excellent (of a function or a transformation of a group; in its everyday sense distinguished). holoedrisch, meroedrisch isomorph: holoedrically, meroedrically isomorphic. verkürzt: reduced. dualistisch: dualistic. vertauschbar: interchangeable. überführen: transfer to. ausführen: execute (of transformations). linear ableitbar aus: linearly deduced from. in Ruhe bleiben: stay at rest. Differentialquotient: differential quotient. ganze rationale Function: entire rational function. r-reihige Determinante: r × r determinant. auflösbar nach: solved with respect to. Erweiterung: prolongation. n-fach ausgedehnt: n-times extended. unendlich benachbart: infinitely close. unendlich fern: infinitely far. Bewegung: movement. Aehnlichkeitstransformation: similitude. Kegelschnitt: conic section. Erzeugende: generatrix. Umhüllungsgebilde: enveloping figure. Paragraph: paragraph. The glossary at the end of each volume has them all, with the places in Volume I or in other works and with a page of the print where each stands; it is also in the repository as terms/glossary.tsv.
+  At their first occurrence, and where a term is easily misunderstood, the German word stands behind the English one in brackets, as in Volume I.
+
+  Notation, in the English only; the German keeps the print:
+  rho and kappa in their usual form; the inequality signs with a slanted bar; const. upright; a raised point for a product of numbers; the bounds of a sum below and above the sign, \sum_{i=1}^{n}, for a sum over several letters \sum_{i,k}^{1...r}; lists with commas and low dots, x_1, ..., x_n; raised dots in ranges, chains of operations, ratios and determinants.
+  [X_i, X_k] for the bracket of two infinitesimal transformations, which the print writes (X_i X_k): in all of Volume III and in Chapters 22 to 26 of Volume II. In Chapters 0 to 21 of Volume II the round, square and curly brackets of functions, (uv), [UV], {UV}, have a meaning of their own and stay as they are printed.
+  Fraktur, the powers of infinity, the numbers of the equations and the letters of all quantities are those of the print.
+
+instructions_check: |
+  # Reading the new English of Lie and Engel, *Theorie der Transformationsgruppen* II and III, beside the German (24 December 2026)
+
+  (The instruction for Claude Opus 5.6 at effort high; nineteen readers, six for Volume II and thirteen for Volume III, each with a part of one volume. V is the volume, K the number of the reader.)
+
+  Sophus Lie wrote this work with Friedrich Engel: Volume II (1890) on contact transformations, Volume III (1893) on the finite continuous groups of the line, the plane and space, on the foundations of geometry and on the structure of groups. It was translated again, so that the reader hears the person who speaks, speaking today: patient and exact in the proofs ("we"), proud and sometimes angry in the preface of Volume III and in the chapters on the work of others ("I"). Your job: find what is wrong in the English.
+
+  Your volume V and your number K are in the message.
+  - `vV/read/read_K.txt`: your paragraphs. O is the German, E the English. A displayed formula stands as {{D1: ...}} in O and as {{D1}} in E, {{N1}} is the call of a footnote, whose text follows as O.N1 and E.N1. \WP{329} is the beginning of a printed page.
+  - `vV/text/glossary.tsv`: German, English, remark. The words follow the English literature on Lie's groups (Campbell, Cohen, Eisenhart, Forsyth, Olver) and depart in places from the English of Volume I by Joël Merker.
+
+  Read in portions of about 25 KB, sentence by sentence, the German first, and write the findings of a portion before you open the next. Read everything; do not skim. Every call makes you read again all that came before it, so put things together.
+
+  For each sentence ask: does the English say the same, with the same conditions, negations, quantities, directions and certainty? Then: does a mathematician of today understand it at the first reading? The mathematics decides where a sentence can be taken in two ways: work it out. In this book that is often so with
+  - "gliedrig": parameters of a group, order of a function group or of an involution system, number of equations of a system; and "Glieder": the terms of a series;
+  - "gleichberechtigt": conjugate for subgroups and infinitesimal transformations, on an equal footing for variables;
+  - "ausgezeichnet": distinguished for functions and transformations of a group, excellent for persons;
+  - "ähnlich", "gleichzusammengesetzt", "isomorph", "Zusammensetzung" (structure);
+  - "sie", "diese", "dieselbe" after two nouns: a group, a transformation, an equation, a family;
+  - "unabhängig von einander" (independent of one another) against "unabhängig von" (not depending on);
+  - "invariant bei", "invariant lassen", "zulassen", "gestatten".
+
+  Findings are rows in `vV/read/rows_K.tsv`, UTF-8, five columns with one TAB between them:
+
+      P0012 TAB kind TAB the English words as they stand, exactly, long enough to occur once in the paragraph TAB what should stand there TAB reason in at most fifteen words
+
+  For a footnote the first column is P0012.N1. Kinds:
+  - **meaning**: the English says something else than the German: a negation, a condition, a quantity, a direction, a degree of certainty, a word or clause lost or added.
+  - **term**: a technical word that is not the glossary's or not the usual one, or two words for one thing.
+  - **unclear**: a sentence one has to read twice, or that is not English; a formula that does not join its sentence.
+  - **voice**: a habit of the person speaking that is lost although English can carry it easily.
+  - **slip**: a misprint or a mistake of the original that shows in a sentence or formula and is not yet in `known_K.tsv` (see below). Column 3 the original as it stands, copied exactly from O or from the display, column 4 what is meant, in LaTeX, column 5 the reason, beginning with "print:" when you have seen in the scan that the book has it so and with "ours:" when the book has it right and only our transcription is wrong; say in it whether you have calculated it or only suspect it. Do the mathematics of a formula where you can do it at sight: signs, indices, exponents, the limits of a sum, a bracket, the number of an equation, page or section that is cited.
+
+  **The slips already known.** `vV/read/known_K.tsv` holds what the translator noted about your paragraphs: number, paragraph, the words, the remark. They are clues and not findings; some are wrong. When you come to the paragraph, decide each of them: do the mathematics, look at the line in the scan, and write into `vV/read/judged_K.tsv`, one row for each, five columns with a TAB between them:
+
+      K017 TAB right | wrong | half | trifle TAB print | ours TAB what should stand there, in LaTeX (for a statement that is false or incomplete: the correct statement in one sentence) TAB reason in at most 25 words
+
+  "half" when something is wrong there but not what the remark says; "trifle" when it is only a matter of loose speech that no reader would stumble over (a constant that is silently taken to be different from zero, a statement in general position). For a mathematical statement that the remark calls false, work it out, with an example where one is needed, before you write "right".
+
+  **The scan.** `python -B -X utf8 tools/strips.py vV/read/tmp_K/a.png 'V:PAGE:words' 'V:PAGE:words:A,B' ...` (run in the folder above; without -I) cuts the lines with these words out of the scan and puts them into one picture, which you open with Read. V is the volume, PAGE the printed page (the \WP marks), "words" four to eight German words that stand in or beside the line; formulas are badly read by the machine, so take words near them. A,B takes A more lines above and B below, so for a displayed formula under the words use 0,4. The number in brackets behind the heading says how well the words were found: under 0.7 it is another line, choose other words. 'V:PAGE:' gives the whole page. Put eight to twelve places into one picture.
+
+  Not to be reported, because it is settled:
+  - German quotation marks „…“ in E: a script sets the English ones. Titles of books and papers stay in their language.
+  - Lie's colon before every formula falls away in English unless the sentence wants one. Lists with dots only, $X_1 f \ldots X_r f$, $x_1 \cdots x_n$, stay as they are printed.
+  - Names that the German has in spaced type and the English does not.
+  - A formula number that stands twice in a chapter.
+  - "degree" for homogeneous functions where Lie writes "Ordnung" (homogeneous of degree zero in the $p$); "order" is kept for groups of functions, for terms, for infinitesimal transformations and differential equations. "Combining" two infinitesimal transformations and "taking their bracket" are the same operation, both are good. "Mr." for Lie's "Herr".
+  - Emphasis that begins or ends at a displayed formula.
+
+  The rule that decides: **a new wording must read at least as easily, at the first reading, as the one it replaces.** When the present English says the same thing and reads well, leave it, even if you would have said it otherwise. The order of the words, the number of sentences and the choice between two good words belong to the translator. Formulas, commands and names stay as they are; report them only when one is missing, wrong or at the wrong place. American spelling.
+
+  A few changes of meaning have been planted in every file, to see how well this reading works; they look like ordinary errors. Do not look for a list of them.
+
+  **The subject index** (Volume III, K = 13). O is full of abbreviations, E writes them out. Check each expansion: does the entry say what the German says, and is it what the cited passage deals with? `python -I -B -X utf8 tools/kw.py V 'REGEX' [N]` prints places of the German text of Volume II or III with their page; Volume I is not here. Compare the Roman and Arabic numbers of every entry with the German, and see that one thing has one name in all entries, the name of the glossary and of the text.
+
+  At the end say how many paragraphs you read, how many rows of each kind, how many known slips right, wrong, half, trifle, the findings that matter most, and what you could not settle.
+
+instructions_last_reading: |
+  (The instruction for Claude Opus 5.6 at effort medium; six readers, each with 984 to 1,102 sentences from both volumes, after the terms had been changed.)
+
+  # A last reading of the language: Lie and Engel, Theory of Transformation Groups II and III
+
+  A program has put the terms of Joël Merker's English of Volume I into our finished translation: "a group with three parameters" became "a three-term group", "have the same structure" became "are equally composed", "remains fixed" became "remains at rest", and so on. Now and then a sentence broke: "would again are only one-term", "the group does not be r-term", "must be a entire function". You look for such sentences.
+
+  Your files hold the changed sentences, one a line: number, tab, sentence. Long formulas are shortened to $…$, displayed ones to [display]; a sentence can end early after an abbreviation. Read every line from beginning to end, as a reader of English, in the order of the file. Do not search with a program: what you look for has no fixed form.
+
+  **Report** a line when its English is wrong or says something that cannot be meant: a wrong form of a verb; a missing, doubled or superfluous word; singular for plural or the other way round; a wrong article; a preposition that does not go with its word; a comparison or an "either … or" that no longer fits; a sentence that has lost its sense; a word of the program in a place where the everyday meaning was meant (for example "the group executes" or "term" where a "member" of something is meant).
+
+  **Do not report** the terms themselves. They are Merker's and stay: r-term, two-term, "is r-term", number of terms, q-term system, once-, twice-, n-times extended, m-fold transitive, composition, equally composed (with), excellent, compound, holoedric, meroedric, reduced, dualistic (of, to), interchangeable, exchange, transfers X to Y, execute a transformation, linearly deduced from, at rest, fix, stay fixed, leave invariant, admit, differential quotient, entire rational function, solved with respect to, joint solution, integration constant, associative rule, of first order, of second degree, homogeneous of order zero, infinitely close, infinitely far, enveloping, cut each other, movement, similitude, origin of coordinates, univalent invertible, paragraph, embrace, condition-equation, left out terms, initial terms, determination pieces, generatrix, line element, image-point, relation of involution, associate to, totality, region, domain, element-M, conjugate, type, kind. Nor matters of taste, nor the mathematics, nor commas that are only a matter of taste.
+
+  **Write** your findings to `found_K.tsv` in this folder (K is your number), one line each, tab between the fields:
+  number of the line, the words as they stand (long enough to be found once), the words as they should be, and what is wrong in a few words.
+  Keep the formulas in LaTeX as they stand. If you are not sure, put a question mark in front of the last field. At the end tell me how many lines you read in each file and how many you reported.
+
+instructions_sample_beside_the_scan: |
+  (The instruction for Claude Opus 5.6 at effort high; four readers, forty-eight pages drawn at random from both volumes.)
+
+  # Reading a transcription beside the scan: Lie and Engel, *Theorie der Transformationsgruppen* II (1890) and III (1893)
+
+  For every page you get three pictures of the printed page (`pNNNNa.png` top, `b` middle, `c` bottom; they overlap a little) and the German LaTeX of that page (`pNNNN.tex`).
+
+  **The job.** Read the LaTeX of the page word by word and sign by sign beside the pictures and write down every place where the LaTeX says something else than the print: a word, a letter, an index, an accent or prime, a sign (+, -, =, ≡), a summation bound, a number of a formula or page, a missing or doubled word, a missing line. A few errors were put into these copies on purpose, so that we can measure the reading; you are not told how many. Do not look for a list of them, and do not open other files than the pictures and the `.tex` of your pages.
+
+  **Look closely at** indices (1, 2, i, j, k, l, ν, μ, ϰ, τ), primes, x and z, n and m, φ and ψ, signs, `nicht` present or missing, `abhängig` and `unabhängig`, numbers in brackets, the letters of the German script (Fraktur) in formulas.
+
+  **Not to report:** line breaks, hyphens at the end of a line, spacing, the running head and page number, the size of brackets, italics and spaced type, the way a formula is set out in lines, `[§ 106.]`, `[Satz 8.]` and `[Theorem 5]` for the headings, `\footnote[*)]{...}` for the notes under the page, a summation index that the print puts at the right of the sign and the LaTeX sets as `{}^{\nu}`. The page begins and ends in the middle of a sentence; a word divided between two pages stands whole on one of them.
+
+  **When you are in doubt** look at the picture again, if needed enlarged (you may cut out a part of the picture with Python and PyMuPDF or Pillow into your own folder and read it). Say when a place in the print is not legible.
+
+  **If the print itself is wrong** (the LaTeX agrees with it, but the mathematics or the German is certainly in error), write the row with kind `print`.
+
+  **The answer** is one file, tab-separated, one row a finding: volume, page, what the LaTeX has (with enough around it to be unique), what the print has, kind (`word`, `letter`, `index`, `sign`, `number`, `missing`, `extra`, `punctuation`, `print`), how sure you are (`sure`, `likely`, `doubtful`). A page without findings gets a row with `-`. Then report in a few lines: pages read, number of findings by kind, places that could not be read.
+
+what_we_tried: |
+  # What we tried, what worked, what did not
+
+  Before we spent money on a whole book we made short tests, and some things we learned only on the way. This page goes with every edition we publish, so that you need not make the same tests again. All of it is from December 2026; the prices are those of the batch interfaces. How we work now is described in [METHOD.md](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/METHOD.md).
+
+  ## Why we do this
+
+  Much of the best mathematics of the nineteenth and early twentieth centuries exists in one language only, in scans that cannot be searched. A mathematician who does not read German, French or Italian cannot read it. A good translation of a whole book has become cheap: a few dollars and an evening. So we make them, give them away, and say how it is done, in the hope that others do the same for the books and the languages they care about.
+
+  ## Reading the scan
+
+  | We tried | What happened | What we do now |
+  |---|---|---|
+  | One reading by a strong model at a high setting, every page in two enlarged halves | A good text for 6 to 10 cents a page. Nothing shows where it is wrong. | Two cheaper readers, and a look at every place where they differ: 3 cents a page. |
+  | The same thirteen difficult pages in six settings ($2.16) | Claude Opus 5.6 read the same thing at low, medium and high effort, with one picture a page or with two: at most one small difference on the thirteen pages. Claude Haiku 5.5 at high effort differed at a dozen places, for a tenth of the price. | Opus at low effort reads first, Haiku second. |
+  | A model that sees only an enlarged strip decides the differences | Nearly always right. In Landau's book it took a speck for a sign, or one Greek letter for another, three times, and we followed it. | What it says is looked at on the whole page, and in a second copy of the book where a dot or a thin stroke decides. |
+  | Asking about a few examples of a difference that comes up often | In a paper by Frobenius a worn 0 had been read as 1 in 39 places. The answers were right, but nobody carried them over to the other places. | If one place of a group goes against the first reading, all of them are looked at. |
+  | Trusting two readers who agree | Both miss a sign that has lost a stroke in the print, such as ≤ that looks like <. | A program picks out these signs by their shape, and we look at them. |
+  | Trusting a typed text that volunteers had proofread | Maxwell's *Treatise* and Gibbs's papers at Wikisource looked finished, but pages marked as proofread still differed from the print in two to four places, mostly in formulas, indices and tables. | Every page is read beside the print by Claude Sonnet 5.6 at medium effort, with errors planted in the text: it found 1,160 of 1,163. Then the formulas are read for what they say, which brings out the misprints of the print itself. |
+  | Grok 4.7 as a reader of pages | At high effort 26 to 28 cents and eight minutes a page; at low effort 8 cents, with small slips. | We do not use it for pages. It was the judge in the tests below. |
+  | Looking for italics and spaced words by eye | In our German text of Emmy Noether's papers about two hundred stressed words and phrases had lost their stress, although every page had been looked at. | A program measures the slant and the spacing of every printed word and lists what the text does not mark ([tools/typeface.py](https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/method/tools)). It needs less than a minute for a book. |
+  | The same program on a book that stresses by spacing alone | In Minkowski's *Geometrie der Zahlen* the gaps inside short words without tall letters gave many false alarms, and spaced words were hidden among them. | A second program learns the width of every letter from the plain words and compares each word with its letters ([tools/wordwidth.py](https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/method/tools)). Spaced words are four to seven pixels a gap too wide, plain ones less than one. It found 25 stressed words that two readings had not marked. |
+  | Checking a finished text against a machine reading of the scan | One machine reading of Dirichlet's *Werke* differed from our text at 5,000 places, another at 8,400, nearly always by a mistake of the machine. | A program takes two machine readings and lists only the places where both disagree with our text and agree with each other ([tools/tworead.py](https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/method/tools)). In the second volume of Dirichlet's *Werke* that was about 200 places out of 91,480 words, and four of them were mistakes of ours. It costs nothing. Formulas are not checked by it. |
+
+  ## Translating
+
+  | We tried | What happened | What we do now |
+  |---|---|---|
+  | The model writes the whole LaTeX again, formulas included | Two to five times the price (partly because the parts were small), and now and then an index had changed without a word. | A program takes the displayed formulas out and puts them back. The model reads them and returns only the words. |
+  | Short parts | At its highest setting GPT-6.2 Sol thinks 30,000 to 57,000 tokens about a request, almost whatever its length. A thousand words of prose cost 30 cents in parts of 1,900 words, 7 to 10 cents in parts of 4,000, and 4 to 4.5 cents in parts of 7,000. | Parts of about 7,000 words, or 50 to 60 printed pages. |
+  | A stronger model, GPT-6.3 Astra | Five times the price. In a blind comparison of the 53 passages that differed most it came out about even. | GPT-6.2 Sol. |
+  | Cutting the text at every displayed formula | Cheap and safe, but it cuts an author's sentences to pieces. | Whole paragraphs, with a mark for each displayed formula. |
+  | Asking for the author's voice in general words | A long text about the voice made the authors sound more alike. Without names, a judging model recognized the author in 90 percent of the passages; in the originals it was 99. | The text about the voice, and a page about how this author talks, made from the original. With it the judge was right in 99 percent. |
+  | Five prompts on the same seventeen passages by al-Khwārizmī and al-Battānī ($2.33) | With a page about the author the translation talked more than he does, cut his long sentence into five, and gave our own sample sentences back word for word. With a list of prohibitions it was exact and stiff. With the general text and two sentences more (“Keep the original imagery. Be exactly as formal as the author intended to sound …”) images, long sentences and tone stayed. Where he only reckons, all five were nearly the same. | The general text with the two sentences, for translations made from 24 December on. [The passages side by side](prompts_compared.md). |
+  | Translation by Claude Opus 5.6 | The closest to the words of the original. Read alone it mostly sounded like a translation, and it never came first in thirty comparisons. | Claude makes the glossary, checks the meaning and sets the book. |
+  | Translating a book anew that already had an accurate English version | The gain is in the passages where somebody talks or explains. Between chains of formulas there is little to gain. | Paragraphs with running text are translated again. |
+  | Leaving out the paragraphs with few words between the formulas | In Emmy Noether's papers the old stiff English was left standing in 292 paragraphs, side by side with the new. A second batch for them cost 76 cents. | Every paragraph with four words or more goes along. The short rest is searched for stiff phrases: "is put", "there results", "it is to be remarked that". |
+  | A book in which a dozen people speak | The second volume of Dirichlet's *Werke* has his own papers and letters, two memorial addresses, and letters by Gauss, Kronecker and Humboldt, in German, French and Latin. Our first English made them all sound alike. | A request holds what one person says in one language, or one correspondence, with the page about that person. It made fourteen requests and cost no more than the usual cutting by length. |
+
+  ## Checking
+
+  | We tried | What happened | What we do now |
+  |---|---|---|
+  | Comparing the formulas by program | All formulas were right, and still a section number, a stressed word, small capitals or a cited title had gone. | The program compares commands, numbers, notes, page marks and stress as well, paragraph by paragraph. |
+  | A second model reads the English beside the original | We plant wrong meanings in its copy, so that we know how much it finds: 27 of 28 in Landau, 40 of 42 in Riemann, 42 of 42 in Noether. Low, medium and high effort found the same. | Every paragraph is read this way. |
+  | Letting that reader improve the English | The text became more exact and harder to read. | A correction has to read at least as easily as what it replaces. |
+  | Taking the stress off the names of persons by a rule | The rule was made for Landau's *Handbuch*, where nearly every spaced capital is a name. In Minkowski's *Geometrie der Zahlen* it took about 200 stressed terms (boundary, interior, volume) for persons and set them plain, in the German and in the English alike, so that comparing the two showed nothing. | The names are listed for each book, and every build prints the words it took for names. |
+  | Comparing two builds of a book by their text | A picture that had been cut off did not show. | The pages are compared as pictures too. |
+  | Putting new paragraphs into an older translation | The older English had moved a conclusion out of a displayed formula, or a condition into one. So about ten clauses were lost or stood twice. Three small pieces that belonged to no paragraph had gone as well, among them a footnote. Six readers had read every paragraph and not noticed. | After the text is put back, programs compare all formulas, numbers, notes and headings with the original and list what has no partner ([tools](https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/method/tools)). |
+  | Reading the source instead of the page | In the same book fifty commas and full stops stood behind their displayed formulas. In the LaTeX they looked right. | We look at some fifty printed pages of every book. |
+  | Setting a book in another language without telling LaTeX the language | In both our volumes of Dirichlet the German, French and Latin words were divided at the ends of lines by English rules ("relati-ven"). No warning shows this. | The language is set for every text. The words divided in the finished PDF are listed and read through once ([tools/divided.py](https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/method/tools)). |
+  | A program that finds the pages for the glossary | It often chose a page where the word means something else. | We choose the page. The program checks that the term stands there in both languages. |
+  | Taking the words for peoples and religions from the older translation | In al-Battānī's tables of kings the emperor Julian is *al-ḥanīf*, a word that the Quran uses of Abraham. Nallino's Latin of 1907 has *paganus*, and our glossary and our tables had "the Pagan". In al-Khwārizmī's *Algebra* our list of contents still had the headings of the English of 1831, with a "dowry" where the Arabic speaks of the compensation due for intercourse with a slave woman, although Ruska had pointed it out in 1917. | Before a text goes out for translation, the glossary is gone through for such words, and so are headings, tables and index. The word is looked up in the text and in the writings of its own tradition, and the original stands in a note. |
+  | Trusting a table of symbols that a model had made | It looked right. | Readers compare every row with the papers, with mistakes planted in it: in Dirichlet's 207 rows they found all fourteen, and one real one. |
+  | Calling an edition complete because every chapter has its translation | In al-Battānī's *Zīj* 690 small notes, printed under the tables of places and stars, stood in English only as a few words in the tables, while the description said that everything was translated. A moderator at Hexagon noticed it. | A program compares original and translation page by page and note by note. Every page that is much shorter in English is looked at before we call an edition complete. |
+  | One English word where the original has two | Landau defines a *Polynom* as a *ganze rationale Funktion* with rational coefficients. The translation had “polynomial” for both, so his first definition ran in a circle. The reading beside the original did not notice, because every single sentence was right. | The definitions of a book are read once more by themselves, as a reader meets them. Landau's now has the older “rational integral function”. |
+  | Links set by a program at every “(5)” and “Theorem 12” | Most were right. Some led to the formula of the same number in another section, and references inside italic statements were missed. | Two lists are made and read: every link beside the first words of the place it leads to, and every reference that has no link. |
+  | Having a finished transcription checked by a third reader | The reader finds nothing, and nobody knows how hard it looked. | A program first spoils the text. In Dedekind's writings on ideals it put two errors on each of 72 pages drawn at random. The third reader found all 144 of them, and no mistake of ours. |
+  | Writing notes on what became of an author's questions, from what the model knew | For Dedekind one proof was placed in the wrong paper, and seven later results were missing. The remarks of Emmy Noether and Øystein Ore in his collected works had them. | The notes of earlier editors are read first and credited. Then every reference is looked up. |
+  | Listing a misprint from one scan | Of the first 68 for Landau four were specks, or type that had broken in one copy. In Eisenstein's papers somebody had corrected one library's copy with a pen, on ten pages, so neatly that the corrections pass for print. | A misprint that hangs on a dot or a missing stroke is looked up in a second copy, and two copies are compared page by page where we have them. |
+  | Asking readers to judge possible misprints | Of some six hundred places in Eisenstein's papers that looked like misprints about thirty were mistakes of our own transcription, mostly a single letter or sign. The first reading and two later ones had not seen them. | Every place is judged on the pictures of the page, with false entries hidden in the list. In Eisenstein 19 of 20 were recognized, and the twentieth led to a misprint that nobody had seen. |
+  | Putting page marks into a finished text | At 81 page marks two words had run together, because LaTeX drops the space behind a command. No comparison with the original showed it. | The words of the finished book are listed, and what is no word is looked up. |
+  | Taking the formulas over from the older version | In 47 places of Eisenstein's papers the full stop behind a displayed formula was missing, since the older English had gone on in another way. | [tools/ends.py](https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/method/tools) lists the displays without a sign before a new sentence. |
+  | Translating four books together in 43 parts | The same unit of measure came back with different names in different books of Chinese mathematics: 石 as *dan* in one and as *shi* in another, 匹 as *pi* and as *bolt*. Whoever reads a single part can hardly see that; one reader noticed it, at one place. | A list of every term and unit with its English over all the books is made and read before they are set. |
+  | Carrying the names of commentators over from an older translation | In the Chinese classics only the layout of the page tells who is speaking in a note. A program took the names from our older English. In about fifty passages a name was missing or stood in the wrong place. | The two texts are compared name by name, passage by passage. |
+  | Calling the print wrong because two electronic texts agree | For Li Ye's *Sea Mirror* our records gave the place in the scan only for the expressions in counting rods. A program cut the other 79 places of our list out of the scan. All of them stood there as listed; we had not known it before. | Every entry is looked up in the scan before a list of misprints goes out, and the record says where. |
+
+  ## What we do not know
+
+  - The judge of the voice was a model, and the tests were small. Whether a translation is good to read is for its readers to say, and we should like to hear from them.
+  - We have made the tests for English only. For another language the page about the author and the list of what makes a translation sound dead have to be made afresh.
+  - A mistake that both readers of a scan make in the same way is not found, unless it is one of the kinds we look for by program. Where a formula matters, look at the scan.
+
+  This page is dedicated to the public domain under CC0 1.0.
+
+do_it_yourself: |
+  # Doing this with a book, and a language, of your own
+
+  Everything in this folder is in the public domain (CC0 1.0): the instructions, the pages about the authors, the programs. Take them and change them. You need a scan or an editable text, an account for the batch interface of a model provider, some patience for the glossary, and somebody who likes to read in your language.
+
+  ## The steps
+
+  1. **Look for an editable text first.** Project Gutenberg, Wikisource and [our own editions](https://github.com/KokunoYumeto/modern-latex-manuscripts) have many classics as LaTeX or as plain text. Then you can skip the scan. Check that the work is free in your country: in the European Union that is 70 years after the death of the author, and the same holds for editors and translators whose words you use.
+  2. **If there is only a scan:** settle one form in LaTeX for everything the book prints ([transcription.txt](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/method/transcription.txt)), and send ten to fifteen pages of different kinds as a test. Then let two different models read every page, compare the two readings by program, and look at every difference on the page ([differences.txt](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/method/differences.txt)).
+  3. **Make the glossary in your language.** One or two hundred terms are enough for a book. Take the words from two or three textbooks that students read in your language now, and from an official word list if there is one, and write beside each term where it comes from. Where two words are in use, choose one and keep it. Note the words whose meaning has changed since the book was written. Then go through the list once more for words that come from colonial or church translations, above all with very old books: heathen, idol, barbarian, demon, saint, sin. Look up what the word means in the text itself and in the writings of its own tradition, say that in your language, and put the original word in a note.
+  4. **Say how the author should sound.** In our last comparison a general text about the voice ([voice.txt](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/method/tools/voice.txt)) with two sentences more did best: keep the original imagery, and be exactly as formal as the author intended to sound ([the passages side by side](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/method/prompts_compared.md)). Put it into your language. Before that we wrote a page about each author, with ten of their sentences translated by ourselves ([authors](https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/method/authors)). With such a page a reader recognizes the author more easily, but the model can overdo what the page describes, or hand the sample sentences back. If you write one, take the samples from passages that you are not going to translate.
+  5. **Change the instruction for your language.** The list of what makes a translation sound dead is about English. Every language has its own list: words that only translations use, a passive nobody says, a word order taken over from the original. Say also how numbers, ordinals, names, titles and quotation marks are written.
+  6. **Cut the text.** Whole paragraphs with a number each; every displayed formula gets a mark, every footnote a mark and its own number. Our programs for this are in [tools](https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/method/tools).
+  7. **Send two parts first,** one where the author talks and one full of proofs. Read them aloud. Change the instruction where it goes dead, and then send the rest, in parts of about 7,000 words.
+  8. **Check it twice.** A program compares formulas, numbers, commands, notes and stress with the original. Then another model reads every paragraph beside the original for the meaning ([check.txt](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/method/check.txt)). Plant some wrong meanings in its copy, so that you know how much it finds. After that, give a chapter to somebody who knows the subject and your language, but not the original.
+  9. **Put it together and say how it was made:** which models at which settings, what it cost, what was checked and what was not.
+
+  ## What it costs
+
+  For a book of 500 pages, in December 2026: about $15 to transcribe the scan, $3 to $5 to translate, about $2 for the second model that checks. The answers of a batch came back after five to forty minutes. What takes the time is the rest: the glossary, the decisions, the reading and the layout. For us a model did most of that too, in a running session; for a long book this came to more than the readings and the translation together.
+
+  ## What a request looks like
+
+  One line of the batch file, for the interface of OpenAI. The instruction and the glossary come first and are the same in every request, so most of them cost only a tenth.
+
+  ```json
+  {"custom_id": "noether_06", "method": "POST", "url": "/v1/responses",
+   "body": {"model": "gpt-6.2-sol", "reasoning": {"effort": "max"}, "max_output_tokens": 128000,
+            "instructions": "the instruction + the glossary",
+            "input": "THE TEXT ..."}}
+  ```
+
+  A paragraph as it is sent (from Emmy Noether's paper of 1916 on the invariants of finite groups):
+
+  ```text
+  [P0699] Die endliche Gruppe $\Hgrp$ bestehe aus den $h$ linearen Transformationen (von
+  nichtverschwindender Determinante) $A_1\cdots A_h$, wobei durch $A_k$ die lineare Transformation
+  {{D1: \[ x_1^{(k)}=\sum_{\nu=1}^{n}a_{1\nu}^{(k)}x_\nu,\cdots,
+  x_n^{(k)}=\sum_{\nu=1}^{n}a_{n\nu}^{(k)}x_\nu \]}} oder abkürzend: $(x^{(k)})=A_k(x)$
+  dargestellt sei. ...
+  ```
+
+  and as it comes back:
+
+  ```text
+  [P0699] Let the finite group $\Hgrp$ consist of the $h$ linear transformations (with nonzero
+  determinant) $A_1\cdots A_h$, where $A_k$ denotes the linear transformation {{D1}}, or, for short,
+  $(x^{(k)})=A_k(x)$. ...
+  ```
+
+  A program puts the formula back where the mark stands. With the translation comes a short list: terms the model had to choose, mistakes it noticed in the original, and places it could not settle. That list is worth reading beside the scan.
+
+  If you make something with this, or find a better way, we should like to know: open an issue at https://github.com/KokunoYumeto/modern-latex-manuscripts/issues.

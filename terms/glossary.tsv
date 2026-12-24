@@ -1,0 +1,232 @@
+German	English	page of the print	source	remark
+Abbildung, abbilden	representation, represent; map	II, p. 454, III, p. 21	Compare Eisenhart, § 60, p. 242.	Points of one space assigned to figures of another, as the straight lines of space to the points of a manifold.
+Abschnitt	volume	II, p. 35, III, p. 1	Merker, vol. I, ch. 17, § 81.	The three volumes are the three Abschnitte of the work.
+Abstandsfunction	distance function	III, p. 487	Compare Eisenhart, § 47, p. 192.	A function of two points that plays the part of their distance. In Lie's setting an invariant of two points.
+Abtheilung	Part	II, p. V, III, p. V	Forsyth, Part IV, title page.	A volume is divided into Parts, a Part into chapters.
+abwickelbare Fläche	developable surface	II, p. 69, III, p. 191	Forsyth, vol. V, § 93, p. 227.	
+adjungirte Gruppe	adjoint group	II, p. 301, III, p. 13	Merker, vol. I, ch. 16, introduction.	
+ähnlich, Aehnlichkeit	similar, similarity	II, p. 308, III, p. 1	Merker, vol. I, ch. 19, introduction.	Two groups are similar if a change of variables transfers one to the other.
+Aehnlichkeitstransformation	similitude	II, p. 443, III, p. VI	Merker, vol. I, ch. 26, § 136.	A similarity in the sense of geometry, not the similarity of two groups.
+allgemeine lineare Gruppe	general linear group	II, p. 399, III, p. 4	Merker, vol. I, ch. 26, § 135.	In Lie's terminology the full affine group, translations included. The general linear homogeneous group is what is now called $\mathrm{GL}(n)$.
+allgemeine projective Gruppe	general projective group	II, p. 307, III, p. 6	Merker, vol. I, ch. 12, § 55.	All collineations of the space.
+allgemeine Lage	general position	II, p. 396, III, p. 2	Merker, vol. I, ch. 6, § 29.	A point is in general position if it is no special point for the group in question.
+allgemeine Lösung	general solution	III, p. 2	Merker, vol. I, ch. 10, § 48.	Merker uses the same English words for Hauptlösungen.
+Anfangsglieder	initial terms	II, p. 410, III, p. 807	Merker, vol. I, ch. 24, § 123.	The terms of lowest order of a series expansion.
+associatives Gesetz	associative rule	III, p. 778	Merker, vol. I, ch. 21, introduction.	Of the multiplication of a number system or the composition of transformations.
+Auflösung, auflösen nach	solution, solve with respect to	II, p. 8, III, p. 79	Merker, vol. I, ch. 5, § 21.	
+ausführbare Operationen	executable operations	II, p. 191, III, p. 115	Merker, vol. I, ch. 22, introduction.	Differentiation, elimination and the solution of equations, as against the integration of differential equations.
+ausgeartet	degenerate	II, p. 455, III, p. 21	Merker, vol. I, ch. 12, § 55.	
+ausgezeichnet	excellent	II, p. 435, III, p. 13	Merker, vol. I, ch. 16, § 77.	An excellent function of a function group is in involution with all functions of the group. An excellent infinitesimal transformation is interchangeable with all transformations of the group and so belongs to its centre. In the later literature also distinguished or singular.
+Axiom	axiom	III, p. XXII	Merker, vol. I, Introduction and ch. 1.	In Volume III mostly the axioms of Helmholtz.
+Bahncurve	integral curve	III, p. 86	Merker, vol. I, ch. 6, § 28.	The curve that a point describes under a one-term group. Later: path curve, orbit.
+Bedingungsgleichung	condition-equation	II, p. 77	Merker, vol. I, ch. 20, § 95.	
+Bereich	region	III, p. 341	Merker, vol. I, ch. 21, § 104.	Of values, points or other figures. Compare Gebiet.
+sich berühren	touch	II, p. 4, III, p. 24	Merker, vol. I, ch. 6, § 28.	Of curves, surfaces and element manifolds.
+Berührungstransformation	contact transformation	II, p. 6, III, p. XV	Merker, vol. I, ch. 23, § 119.	
+Bestimmungsstücke	determination pieces	II, p. 77	Merker, vol. I, ch. 25, § 127.	The quantities that determine a figure, as centre and radius a sphere.
+beweglicher Raum	movable space	III, p. 448	Compare Campbell, § 26, p. 20.	
+Bewegung	movement	II, p. 443, III, p. VI	Merker, vol. I, ch. 1.	The movements of a space form a group, the non-Euclidean movements too. Later: motions.
+Bildpunkt, Bildebene, Bildmannigfaltigkeit	image-point, image plane, image manifold	II, p. 25, III, p. 14	Merker, vol. I, ch. 16, § 78.	
+Bogenelement	arc element	III, p. 395	Compare Campbell, § 249. Forsyth, vol. V, p. 246.	Later written $ds$.
+Brennfläche	focal surface	II, p. 70, III, p. 697	Compare Cayley, Collected Papers, vol. XIII, no. 928, p. 228.	The points in which infinitely close straight lines of a family of $\infty^2$ cut each other.
+Bündel	bundle	II, p. 109, III, p. 191	Merker, vol. I, ch. 26, § 140.	The straight lines, planes or directions through a point.
+Büschel	pencil	II, p. 72, III, p. 124	Compare Campbell, § 257, p. 330.	A one-fold family: the planes through a straight line, the straight lines of a plane through a point.
+Cayleysche Linienfläche dritter Ordnung	Cayley's ruled surface of third order	III, p. 196	Eisenhart, § 25, Example 5 (p. 85).	
+Charakteristik	characteristic	III, p. 126	Forsyth, vol. V, p. 230. Campbell, § 222.	Of a partial differential equation of first order.
+charakteristische Function	characteristic function	II, p. 252, III, p. 80	Eisenhart, § 62.	The function $W(z,x,p)$ that determines an infinitesimal contact transformation.
+charakteristische Gleichung	characteristic equation	III, p. 772	Eisenhart, § 40.	Introduced by Killing. Its roots tell with which transformations a given one spans a two-term group.
+Collineation	collineation	II, p. 448, III, p. 129	Merker, vol. I, ch. 26, introduction.	A projective transformation of points.
+Complexgerade, Liniencomplex	straight line of the complex, line complex	II, p. 447, III, p. 128	Campbell, § 198, pp. 255–256.	A family of $\infty^3$ straight lines of space.
+conforme Gruppe	conformal group	II, p. 460, III, p. VI	Compare Campbell, pp. 31–32 and § 305.	
+Congruenz, congruent	congruence, congruent	III, p. VIII	Merker, vol. I, ch. 1.	
+conjugirt imaginär	complex conjugate	III, p. 381	Cohen, § 25, p. 79.	Not to be confused with gleichberechtigt.
+Connexcoordinaten	connex coordinates	III, p. 530		After Clebsch's connex, the figure of a point and a plane.
+continuirlich	continuous	II, p. 292, III, p. 1	Merker, vol. I, ch. 9, § 39.	
+Coordinatenanfang	origin of coordinates	II, p. 18, III, p. 2	Merker, vol. I, ch. 16, § 79.	
+Covariante	covariant	III, p. 755	Campbell, § 98, p. 119.	
+Curvenschaar, Flächenschaar	family of curves, of surfaces	II, p. 20, III, p. 30	Campbell, § 239, p. 302 and § 106, p. 134.	
+Definitionsgleichungen	defining equations	II, p. 115, III, p. 2	Merker, vol. I, ch. 11, § 49.	The linear partial differential equations that the coefficients of the infinitesimal transformations of a group satisfy.
+Dehnung	stretching	III, p. 355	Compare Campbell, § 255, pp. 326–327.	
+derivirte Gruppe	derived group	III, p. 678	Eisenhart, § 35.	Generated by the brackets of all pairs of transformations of the group.
+Differentialausdruck	differential expression	III, p. 314	Merker, vol. I, ch. 25, § 128.	
+Differentialinvariante	differential invariant	II, p. 260, III, p. XVII	Merker, vol. I, ch. 25, § 131.	
+Differentialquotient	differential quotient	II, p. 2, III, p. IX	Merker, vol. I, ch. 5, § 22.	Later: derivative.
+discontinuirlich	discontinuous	III, p. III	Merker, vol. I, ch. 18, § 86.	Of groups that have no infinitesimal transformations. Later: discrete.
+dualistisch	dualistic	II, p. 307, III, p. 77	Merker, vol. I, ch. 23, § 119.	Of transformations that exchange points and planes, and of figures and groups that such a transformation transfers to each other.
+ebene Mannigfaltigkeit	plane manifold	II, p. 520, III, p. 251	Merker, vol. I, ch. 27, § 145.	A linear subspace of the dimension indicated.
+Ebenencoordinaten, Liniencoordinaten	plane coordinates, line coordinates	II, p. 109, III, p. 718	Campbell, § 152, p. 194 and § 204, p. 263.	
+eigentliche Berührungstransformation	proper contact transformation	II, p. 25	Compare Campbell, § § 178, 233.	One that is not merely the prolongation of a point transformation.
+eindeutig umkehrbar	univalent invertible	II, p. 142, III, p. 280	Merker, vol. I, ch. 9, § 44.	One to one.
+einfach transitiv	simply transitive	II, p. 296, III, p. 233	Merker, vol. I, ch. 13, § 58.	There is exactly one transformation of the group that transfers a point of general position to another.
+einfache Gruppe	simple group	II, p. 389, III, p. 140	Merker, vol. I, ch. 15, § 74.	A group without invariant subgroups.
+Elementcoordinaten	element coordinates	II, p. 14, III, p. 699		
+Elementmannigfaltigkeit, Element-$M_q$	element manifold, element-$M_q$	II, p. 54, III, p. 92	Campbell, § 193.	A manifold of $\infty^q$ elements, each in united position with the infinitely close ones. When $q$ is the largest possible number: a Legendrian submanifold.
+Elementstreifen	element strip	II, p. 59	Compare Cohen, § 48. Campbell, § 222.	$\infty^1$ elements, each in united position with the next.
+Elementverein, Verein	union of elements, union	II, p. 106	Cohen, § 48.	Engel's word for element manifold.
+endlich entfernt	at finite distance	III, p. 460	Eisenhart, § 47.	
+endliche continuirliche Gruppe	finite continuous group	II, p. 292, III, p. 1	Merker, vol. I, ch. 9, § 39.	Finite refers to the number of parameters. Later: Lie group.
+endliche Gleichungen	finite equations	II, p. 308, III, p. 5	Merker, vol. I, ch. 9, § 43.	The equations $x_i'=f_i(x,a)$ of a group, as against its infinitesimal transformations.
+endliche Transformation	finite transformation	II, p. 256, III, p. 4	Merker, vol. I, ch. 6, § 27.	As against an infinitesimal one.
+Erweiterung, erweitern	prolongation, prolong	II, p. 3, III, p. 62	Merker, vol. I, ch. 25, introduction.	The transformation of the derivatives, or of the elements, that a transformation of the points brings with it.
+Erzeugende	generatrix	II, p. 56, III, p. 23	Merker, vol. I, ch. 14, § 65.	Of a ruled surface.
+Euklidische, Nichteuklidische Bewegungen	Euclidean, non-Euclidean movements	III, p. VI	Campbell, § § 255, 305.	
+$n$-fach ausgedehnt	$n$-times extended	II, p. 103, III, p. 12	Merker, vol. I, ch. 13, § 58.	Of $n$ dimensions.
+$m$-fach transitiv	$m$-fold transitive	III, p. 296	Merker, vol. I, ch. 29, § 154.	Any $m$ points of general position can be transferred to any other $m$.
+festhalten	fix	II, p. 470, III, p. 135	Merker, vol. I, ch. 22, § 107.	
+Fläche zweiten Grades	surface of second degree	II, p. 64, III, p. XII	Merker, vol. I, ch. 14, § 65.	Later: quadric.
+Flächenelement	surface element	II, p. 47, III, p. 126	Merker, vol. I, ch. 25, § 129.	A point of space together with a plane through it.
+Fortschreitungsrichtung	direction of progress	II, p. 72, III, p. 30	Merker, vol. I, ch. 6, § 28.	The direction in which an infinitesimal transformation moves a point.
+freie Beweglichkeit	free mobility	III, p. 439	Compare Campbell, § § 247–249.	Lie also speaks of free mobility in the infinitesimal, at a point.
+Functionaldeterminante	functional determinant	II, p. 93	Merker, vol. I, ch. 26, § 134.	Later: Jacobian determinant.
+Functionengruppe	function group	II, p. 177, III, p. 599	Eisenhart, § 69.	Functions of $x,p$ such that the bracket of any two of them is a function of the same functions. It is $r$-term if it has $r$ independent functions.
+Fundamentalsatz, Hauptsatz	fundamental theorem, main theorem	II, p. 293, III, p. 546	Merker, vol. I, ch. 17, § 81.	The three fundamental theorems of the theory of groups.
+ganze Function	entire function, entire rational function	II, p. 151, III, p. 1	Merker, vol. I, ch. 11, § 52.	Mostly a polynomial.
+Gattung	kind	III, p. 749	Merker, vol. I, ch. 22, § 107.	
+Gebiet	domain	III, p. 263	Merker, vol. I, ch. 13, § 58.	Theilgebiet: subsidiary domain.
+gemeinsame Lösung	joint solution	II, p. 121, III, p. 63	Merker, vol. I, ch. 5, § 22 and ch. 13, § 58.	
+gerade Linie, Gerade	straight line	II, p. 4, III, p. 1	Merker, vol. I, ch. 16, § 78.	
+gestatten, zulassen	admit	II, p. 40, III, p. V	Merker, vol. I, ch. 6, § 27.	An equation admits a transformation that leaves it invariant.
+gewundene Curve	twisted curve	II, p. 451, III, p. 180	Cayley, Collected Papers, vol. XI, no. 785, p. 490. Campbell, § 212, p. 270.	A curve of space that lies in no plane.
+gleichberechtigt	conjugate	II, p. 453, III, p. 14	Merker, vol. I, ch. 16, § 78.	Of subgroups and infinitesimal transformations that a transformation of the group transfers to each other. Of variables: on an equal footing.
+gleichzusammengesetzt	equally composed	II, p. 302, III, p. VI	Merker, vol. I, ch. 17, § 80.	Groups with the same composition. Later: groups with isomorphic Lie algebras.
+Gliederzahl	number of terms	II, p. 185, III, p. 3	Merker, vol. I, ch. 15, § 75.	The number of independent members of a group or a system.
+$r$-gliedrige Gruppe	$r$-term group	II, p. 293, III, p. 2	Merker, vol. I, ch. 6, § 27.	A group with $r$ essential parameters. Later: $r$-parameter group.
+$q$-gliedriges vollständiges System	$q$-term complete system	II, p. 124, III, p. 586	Merker, vol. I, ch. 5, § 22.	With $q$ independent equations.
+grösste Untergruppe	largest subgroup	II, p. 377, III, p. 93	Merker, vol. I, ch. 20, § 96.	The largest one that has the property stated.
+Gruppe der reciproken Radien	group of reciprocal radii	III, p. 140	Compare Campbell, pp. 31–32 and § 305.	The conformal group. Reciprocal radii refers to the inversion in spheres.
+Hauptlösungen	general solutions	III, p. 586	Merker, vol. I, ch. 5, § 21.	The solutions of a complete system that reduce to given variables for a given system of values. Later: principal solutions.
+Haupttangentencurve	asymptotic curve	II, p. 76, III, p. 192	Compare Forsyth, vol. V, § 100, p. 244.	
+höhere complexe Zahlen	higher complex numbers	III, p. 747	Campbell, ch. XXV.	The elements of a finite-dimensional algebra. Later: hypercomplex numbers.
+holoedrisch isomorph	holoedrically isomorphic	II, p. 142, III, p. 110	Merker, vol. I, ch. 17, § 80.	Later: isomorphic.
+homogene Berührungstransformation	homogeneous contact transformation	II, p. 135, III, p. 79	Eisenhart, § 59.	It leaves $\sum p_i\,dx_i$ invariant.
+identische Transformation	identity transformation	II, p. 255, III, p. 37	Merker, vol. I, ch. 9, § 39.	
+imprimitiv	imprimitive	II, p. 306, III, p. 363	Merker, vol. I, ch. 13, § 60.	A group is imprimitive if it leaves a decomposition of the space into manifolds invariant.
+Inbegriff	totality; taken together	II, p. 4, III, p. 32	Merker, vol. I, ch. 6, § 29.	
+infinitesimale Transformation	infinitesimal transformation	II, p. 37, III, p. XII	Merker, vol. I, ch. 6, § 27.	Later: vector field, element of the Lie algebra.
+integrable Gruppe	integrable group	II, p. 31, III, p. 679	Eisenhart, § § 36, 42.	Later: solvable group.
+Integrabilitätsbedingungen	integrability conditions	II, p. 388, III, p. 579	Forsyth, vol. V, § § 160–161, p. 413.	
+Integralconoid	integral conoid	III, p. 341	Compare Campbell, § 224.	The surface formed by the characteristics that go out from a point.
+Integralcurve	integral curve	II, p. 19, III, p. 133	Cohen, § 4. Merker, vol. I, ch. 6, § 29.	
+Integralfläche	integral surface	II, p. 72, III, p. 230	Forsyth, vol. V, § 91, p. 222.	
+Integralfunction	integral function		Merker, vol. I, ch. 5, § 21.	A function that is constant along the integral curves of a simultaneous system. Later: first integral.
+Integrationsconstante	integration constant	II, p. 32, III, p. 4	Merker, vol. I, ch. 5, § 21.	
+intransitiv	intransitive	II, p. 305, III, p. 30	Merker, vol. I, ch. 13, § 58.	
+invariante Untergruppe	invariant subgroup	II, p. 303, III, p. 19	Merker, vol. I, ch. 15, § 74.	Later: normal subgroup.
+invariant verknüpft	invariantly linked	II, p. 392, III, p. 124		Of two systems, when each transformation that leaves one invariant also leaves the other invariant.
+Invariante	invariant	II, p. 178, III, p. 14	Merker, vol. I, ch. 6, § 27.	
+Involution, in Involution liegen	involution, be in involution	II, p. 97	Eisenhart, § 61.	Two functions are in involution if their bracket vanishes identically.
+Involutionsbeziehung	relation of involution	II, p. 392	Compare Eisenhart, § 61, p. 250.	
+Involutionssystem	involution system	II, p. 97	Campbell, § 188.	Independent functions that are in involution by pairs.
+irreducibel, reducibel	irreducible, reducible	II, p. 391, III, p. 74	Campbell, § 233.	A group of contact transformations is reducible if a contact transformation transfers it to a group of prolonged point transformations.
+Isomorphismus	isomorphism	II, p. 330, III, p. 19	Merker, vol. I, ch. 17, § 80.	Holoedric: one to one. Meroedric: many to one.
+Jacobische Identität	Jacobi identity	II, p. 173, III, p. 5	Merker, vol. I, ch. 5, § 26.	
+kanonische Form	canonical form	II, p. 198, III, p. XIII	Merker, vol. I, ch. 9, § 46.	
+kanonische Parameter, kanonische Parametergruppe	canonical parameters, canonical parameter group	III, p. 591	Eisenhart, § 12.	The parameters $e_1, \dots, e_r$ of the canonical form of a group. The two parameter groups written in them depend on the constants $c_{iks}$ alone.
+Kegelschnitt	conic section	II, p. 18, III, p. 15	Merker, vol. I, ch. 12, § 55.	
+Klammerausdruck, Klammersymbol	bracket expression, bracket symbol	II, p. 89, III, p. 598	Compare Eisenhart, § § 1, 61. Merker, vol. I, ch. 26, § 142.	Lie has several brackets. See the notation.
+Klammeroperation	bracket operation	II, p. 180, III, p. 137	Merker, vol. I, ch. 26, § 142.	To form the bracket of two transformations or functions.
+kleinste invariante Mannigfaltigkeit	smallest invariant manifold	III, p. 13	Merker, vol. I, ch. 14, § 61.	Later: the orbit of a point.
+Kreispunkte	circular points	II, p. 441, III, p. 382	Cayley, Collected Papers, vol. VI, no. 414, p. 470.	The two infinitely far points common to all circles of a plane.
+krumme Fläche	curved surface	II, p. 454, III, p. 190		A surface that is no plane.
+Krümmungslinien	lines of curvature	II, p. 76, III, p. VI	Campbell, § 207.	
+Krümmungsmass	measure of curvature	III, p. XII	Campbell, § 245.	
+Kugelkreis	spherical circle	III, p. 21	Compare Campbell, § § 33, 201.	The imaginary circle of the infinitely far plane that all spheres have in common.
+kürzeste Linie	shortest line	III, p. 489	Compare Eisenhart, § 47.	Later: geodesic.
+Legendresche Transformation	Legendre transformation	II, p. 115	Forsyth, vol. V, p. 223.	
+linear ableitbar	linearly deduced	II, p. 262, III, p. 35	Merker, vol. I, ch. 11, § 51.	Written as a linear combination with constant coefficients.
+lineare homogene Gruppe	linear homogeneous group	II, p. 307, III, p. XVIII	Merker, vol. I, ch. 15, § 75.	Linear transformations without translations.
+linearer Complex	linear complex	II, p. 447, III, p. 125	Campbell, § § 198–201. Eisenhart, § 46.	A linear equation between line coordinates.
+Linienelement	line element	II, p. 4, III, p. 31	Merker, vol. I, ch. 25, § 127.	A point of the plane together with a straight line through it.
+Linienfläche	ruled surface	III, p. 233	Eisenhart, p. 85, exercise 5 (referring back to p. 67).	
+Mannigfaltigkeit	manifold	II, p. 103, III, p. 20	Merker, vol. I, ch. 6, § 29.	A set of points or other figures given by equations. It need not be smooth.
+Mannigfaltigkeitslehre	theory of manifolds	II, p. 102	Merker, vol. I, ch. 6, § 28.	The geometry of $n$ dimensions.
+Massverhältnisse	metric relations	III, p. 494	Compare Eisenhart, § 47, p. 186.	
+meroedrisch isomorph	meroedrically isomorphic	III, p. 27	Merker, vol. I, ch. 17, § 80.	There is a homomorphism of one group onto the other, with a kernel.
+Monodromieaxiom	monodromy axiom	III, p. 452	Freudenthal, § 2.4, p. 149.	Helmholtz's fourth axiom: a body that is turned about two of its points returns to its first position.
+nach einander ausführen	execute one after the other	II, p. 299, III, p. 396	Merker, vol. I, ch. 9, § 40.	
+normiren	normalize	II, p. 488, III, p. 328	Merker, vol. I, ch. 28, § 105.	
+Normalform	normal form	III, p. 38	Merker, vol. I, ch. 27, § 145.	
+Normalreihe	normal series	III, p. 704	Compare Eisenhart, § 33.	A series of subgroups, each invariant in the one before it. When no term can be put in: a composition series.
+nullgliedrig	zero-term	III, p. 143		Of the subgroup that consists of the identity transformation alone.
+Ordnung einer Transformation	order	II, p. 411, III, p. 11	Merker, vol. I, ch. 11, § 51.	The degree of the first terms in the expansion about a point.
+paarweise invers	inverse by pairs	II, p. 132, III, p. 361	Merker, vol. I, ch. 9, § 45.	The inverse of each transformation belongs to the family.
+Paragraph	paragraph	II, p. 12, III, p. 10	Merker, vol. I, ch. 6, § 29.	Written § .
+Parametergruppe	parameter group	II, p. 384, III, p. 368	Merker, vol. I, ch. 21, § 100.	The group that acts on its own parameters. The first and the second belong to the multiplication from the two sides.
+partielle Differentialgleichung erster Ordnung	partial differential equation of first order	II, p. 1, III, p. 126	Merker, vol. I, ch. 5, § 22.	
+Pfaffsche Gleichung	Pfaffian equation	II, p. 40, III, p. 124	Merker, vol. I, ch. 25, § 128.	A linear equation between differentials.
+Pfaffscher Ausdruck	Pfaffian expression	II, p. 40, III, p. 533	Merker, vol. I, ch. 25, § 128.	Later: a differential form of degree one.
+Pfaffsches Problem	Pfaff's problem	II, p. 135, III, p. 520	Campbell, § 234. Forsyth, vol. V, p. 54.	To bring a Pfaffian expression to a normal form.
+Poissonsches Theorem	Poisson's theorem	II, p. 196	Forsyth, vol. V, § 52.	The bracket of two integrals is an integral.
+Polargruppe	polar group	II, p. 185	Eisenhart, § 69. Forsyth, vol. V, § § 138–139.	The reciprocal function group.
+Potenzreihe	power series	II, p. 404, III, p. 4	Merker, vol. I, ch. 5, § 21.	„Gewöhnliche Potenzreihe“, ordinary power series: with whole positive powers.
+primitiv	primitive	II, p. 322, III, p. 363	Merker, vol. I, ch. 13, § 60.	Not imprimitive.
+projective Gruppe	projective group	II, p. 307, III, p. V	Merker, vol. I, ch. 12, § 55.	
+Pseudogerade, Pseudokreis, Pseudokugel	pseudo-straight line, pseudo-circle, pseudosphere	III, p. 402	Compare Eisenhart, § 47.	Figures that take the place of straight line, circle and sphere for a group that has an invariant of two points. The pseudosphere here is not the surface of constant negative curvature.
+Punktfigur, Punktgebilde	point figure	II, p. 14, III, p. 15	Merker, vol. I, ch. 27, § 146.	As against a figure of elements.
+Punktmannigfaltigkeit	point manifold	II, p. 54, III, p. 341	Compare Campbell, § 193.	As against an element manifold.
+Punktraum	point space	II, p. 142, III, p. 138	Compare Campbell, § 152, p. 194.	
+Punkttransformation	point transformation	II, p. 5, III, p. VIII	Merker, vol. I, ch. 12, § 55.	As against a contact transformation.
+Quadratur	quadrature	II, p. 128, III, p. 505	Merker, vol. I, ch. 25, § 133.	The integration of a given function.
+Rang	rank	III, p. 773	Eisenhart, § 40.	Killing's rank: the number of independent coefficients of the characteristic equation.
+Raumcurve	space curve	II, p. 451, III, p. 185	Compare Campbell, § 212.	
+reciproke einfach transitive Gruppen	reciprocal simply transitive groups	III, p. 782	Merker, vol. I, ch. 20, § 96.	Each consists of all transformations that are interchangeable with those of the other.
+reciproke Functionengruppe	reciprocal function group	II, p. 185	Eisenhart, § 69. Forsyth, vol. V, § § 138–139.	All functions that are in involution with those of the first group.
+reciproke Polaren, Polarsystem	reciprocal polars, polar system	II, p. 25, III, p. 138	Campbell, § 211, p. 269. Cohen, § 49, p. 180.	
+Reciprocitätsverhältniss	relationship of reciprocity	II, p. 184	Merker, vol. I, ch. 20, § 96.	
+regulär, sich regulär verhalten	regular, behave regularly	II, p. 402, III, p. 564	Merker, vol. I, ch. 5, § 21.	Analytic in a neighbourhood of the point.
+Reihenentwickelung	series expansion	II, p. 280, III, p. 3	Merker, vol. I, ch. 11, § 51.	
+$r$-reihige Determinante	$r \times r$ determinant	II, p. 6, III, p. 14	Merker, vol. I, ch. 6, § 29.	
+Coordinatentetraeder, Tetraeder	coordinate tetrahedron, tetrahedron	III, p. 184	Compare Campbell, § § 211–212, pp. 268–269.	
+Repräsentant	representative	II, p. 354, III, p. 15	Merker, vol. I, ch. 16, § 79.	Of a type.
+Riemann-Helmholtzsches Problem	Riemann–Helmholtz problem	III, p. 397	Merker, vol. I, Preface.	To find the properties that mark off the Euclidean and the non-Euclidean movements among all movements of a manifold.
+Rückkehrkante	edge of regression	II, p. 455		Of a developable surface.
+in Ruhe bleiben	stay at rest	II, p. 264, III, p. 28	Merker, vol. I, ch. 11, § 53.	
+Satz	proposition	II, p. 5, III, p. 4	Merker, vol. I, ch. 5, § 23.	The numbered statements headed „Satz“ are called propositions. Compare Theorem.
+Schaar	family	II, p. 13, III, p. 20	Merker, vol. I, ch. 8, § 37.	
+Schmiegungsebene	osculating plane	III, p. 183	Cayley, Collected Papers, vol. XI, no. 785, p. 490.	
+schneiden	cut, cut each other	II, p. 70, III, p. 25	Merker, vol. I, ch. 8, § 38.	
+Schnittmannigfaltigkeit	manifold of intersection	III, p. 510	Compare Merker, vol. I, ch. 24, § 124.	
+simultanes System	simultaneous system	II, p. 72, III, p. 124	Merker, vol. I, ch. 5, § 21.	
+singuläre Lösung	singular solution	II, p. 17	Cohen, § 21, pp. 66–67.	
+specielle lineare Gruppe	special linear group	II, p. 399, III, p. 12	Merker, vol. I, ch. 26, § 135.	Volumes are preserved. The special linear homogeneous group is what is now called $\mathrm{SL}(n)$.
+stehen lassen, stehen bleiben	leave fixed, stay fixed	II, p. 264, III, p. 17	Merker, vol. I, ch. 27, § 145.	
+Stufe, Stufenzahl	grade, grade number	II, p. 525, III, p. 513	Compare Banagl, Definition 2.22, p. 130.	In the characteristic functions $z$ counts twice, $x$ and $y$ once. Later: weight.
+Substitutionentheorie	theory of substitutions	III, p. 296	Merker, vol. I, ch. 13, § 59.	The theory of permutation groups.
+Symbol	symbol	II, p. 39, III, p. 556	Merker, vol. I, ch. 7, § 30.	$Xf=\sum_{i=1}^n \xi_i\,\frac{\partial f}{\partial x_i}$ is the symbol of an infinitesimal transformation.
+systatisch, asystatisch	systatic, asystatic	II, p. 444, III, p. 426	Merker, vol. I, ch. 24, § 121.	A group is systatic if the transformations that leave a point of general position invariant leave every point of a whole manifold through it invariant.
+Tangentialebene	tangent plane	II, p. 47, III, p. 24	Campbell, § 33, p. 28.	
+Theorem	theorem	II, p. 11, III, p. 6	Merker, vol. I, ch. 7, § 30.	The principal results. Theorems and propositions are numbered separately.
+totale Differentialgleichungen	total differential equations	II, p. 73	Merker, vol. I, ch. 5, § 25.	
+Transformationsgruppe	transformation group	II, p. 265, III, p. 2	Merker, vol. I, ch. 9, § 40.	
+transitiv	transitive	II, p. 305, III, p. 13	Merker, vol. I, ch. 13, § 58.	Each point of general position can be transferred to each other one.
+Typus	type	II, p. 205, III, p. 14	Merker, vol. I, ch. 16, § 79.	Similar groups, or conjugate subgroups, form a type.
+Typengattung	kind of types	III, p. 243	Merker, vol. I, ch. 28, § 149.	Types that differ only in the values of parameters.
+überführen	transfer to	II, p. 2, III, p. IX	Merker, vol. I, ch. 6, § 29.	
+Umgebung	neighbourhood	II, p. 381, III, p. 2	Merker, vol. I, ch. 5, introduction.	
+umfassen	embrace	II, p. 372, III, p. 619	Merker, vol. I, ch. 7, § 31.	
+Umhüllungsfigur, Umhüllungsmannigfaltigkeit	enveloping figure, enveloping manifold	II, p. 67, III, p. 233	Compare Campbell, § 192.	Later: envelope.
+unabhängig	independent	II, p. 6, III, p. 2	Merker, vol. I, ch. 5, § 21.	Of infinitesimal transformations: linearly independent with constant coefficients.
+unbeschränkt integrabel	unrestrictedly integrable	II, p. 74, III, p. 346	Merker, vol. I, ch. 5, § 25.	Later: completely integrable.
+unendlich benachbart	infinitely close	II, p. 2, III, p. 60	Merker, vol. I, ch. 24, § § 115, 121.	
+unendlich fern	infinitely far	II, p. 449, III, p. 21	Merker, vol. I, ch. 26, § 135.	At infinity.
+unendliche Gruppe	infinite group	II, p. 289, III, p. XIV	Merker, vol. I, ch. 25, § 133.	A group that depends on arbitrary functions. Later: Lie pseudogroup.
+Unterdeterminante	subdeterminant	II, p. 166, III, p. 188	Merker, vol. I, ch. 14, § 64.	Later: minor.
+Untergruppe	subgroup	II, p. 181, III, p. V	Merker, vol. I, ch. 12, § 54.	Of transformation groups and of function groups.
+unvollständige Berührungstransformation	incomplete contact transformation	II, p. 153	Compare Lie, trans. Delphenich, § 5, no. 15, Theorem IV, pp. 24–25.	
+vereinigte Lage, vereinigt liegen	united position	II, p. 21, III, p. 342	Compare Campbell, § 152.	The element $(z,x,p)$ is in united position with $(z+dz,x+dx,p+dp)$ if $dz-\sum_{i=1}^n p_i\,dx_i=0$.
+verkürzt	reduced	II, p. 550, III, p. 154	Merker, vol. I, ch. 13, § 60 and ch. 17, § 83.	With only the terms of lowest order; or, for an imprimitive group, the group in which the manifolds of the invariant decomposition are transformed.
+Verschiebbarkeit, Drehbarkeit	displaceability, rotatability	III, p. 495	Compare Campbell, § 26, p. 20.	
+vertauschbar	interchangeable	II, p. 266, III, p. 6	Merker, vol. I, ch. 15, § 73.	Later: commuting.
+vertauschen	exchange, permute	II, p. 150, III, p. 27	Merker, vol. I, ch. 6, § 29.	With „unter einander“: permute.
+vollständige Lösung	complete solution	II, p. 102	Compare Campbell, § 157. Forsyth, vol. V, § 73.	Later: complete integral.
+vollständiges System	complete system	II, p. 124, III, p. 586	Merker, vol. I, ch. 5, § 22.	Of linear homogeneous partial differential equations of first order.
+Werthsystem	system of values	II, p. 4, III, p. 338	Merker, vol. I, ch. 5, § 21.	Values given to the variables.
+wesentliche Invariante	essential invariant	III, p. 399		An invariant of several points that is not made up of invariants of fewer points.
+wesentliche Parameter	essential parameters	III, p. 27	Merker, vol. I, ch. 9, § 45.	Parameters whose number cannot be lowered.
+Zahlenmannigfaltigkeit	number manifold	III, p. X	Compare Eisenhart, § 47.	The systems of values of $n$ variables.
+Zahlensystem	number system	III, p. XXII	Compare Campbell, § 312, pp. 406–408.	An algebra of higher complex numbers. A „begränztes“ number system is one of finite dimension.
+zerlegen, Zerlegung	decompose, decomposition	II, p. 49, III, p. 595	Merker, vol. I, ch. 6, § 28.	Of a space into the manifolds of an invariant family.
+zuordnen	associate to	II, p. 29, III, p. 126	Merker, vol. I, ch. 5, introduction.	
+zusammengesetzt (von Gruppen)	compound	III, p. 363	Merker, vol. I, ch. 15, § 74.	Of a group that has invariant subgroups. In Volume III, p. 702, the authors give the word up again.
+Zusammensetzung	composition	II, p. IV, III, p. XIV	Merker, vol. I, ch. 17, introduction.	The constants $c_{iks}$ in $[X_i, X_k]=\sum_{s=1}^r c_{iks}X_sf$, later structure constants. Groups with the same constants have the same composition.
+Zuwachs, Increment	increment, increase	II, p. 89, III, p. 313	Merker, vol. I, ch. 7, § 30.	

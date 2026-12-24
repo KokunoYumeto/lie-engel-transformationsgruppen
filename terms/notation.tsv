@@ -1,0 +1,10 @@
+German, as printed	English	remark	places
+$\varrho,\ \varkappa$	$\rho,\ \kappa$	The letters rho and kappa.	II, p. 3, 37; III, p. 18, 705
+$x_1 \cdots x_n$	$x_1, \dots, x_n$	Lists. In sums, products, ratios, determinants and ranges of indices the English has raised dots without commas: $x_1+\cdots+x_n$, $(i=1 \cdots n)$.	II, p. 88
+$\sum_1^n{}^i\,,\ \prod_1^n{}^i$	$\sum_{i=1}^n\,,\ \prod_{i=1}^n$	Sums and products over one index.	II, p. 37, 535; III, p. 2, 760
+$(AB)$	$[A, B]$	The bracket $ABf-BAf$ of two infinitesimal transformations, in Volume II in Chapters 22 to 26. The brackets of functions, explained in the appendix of each volume, have the signs of the print in both languages.	II, p. 406
+$\leqq,\ \geqq$	$\leqslant,\ \geqslant$	Less than or equal to, greater than or equal to.	II, p. 36; III, p. 142
+$1\mathbin{.}2$	$1 \cdot 2$	Multiplication. The print has the point on the line or raised, the English always raised.	II, p. 26; III, p. 2
+$\mathrm{Const.},\ \mathrm{const.}$	$\mathrm{const.}$	A constant.	II, p. 44; III, p. 4
+$x_1 \ldots x_n$	$x_1, \dots, x_n$	Lists. In sums, products, ratios, determinants and ranges of indices the English has raised dots without commas: $x_1+\cdots+x_n$, $(i=1 \cdots n)$.	III, p. 2
+$(X_iX_k)$	$[X_i, X_k]$	The bracket $X_iX_kf-X_kX_if$ of two infinitesimal transformations. The brackets of functions, explained in the appendix of each volume, have the signs of the print in both languages.	III, p. 2

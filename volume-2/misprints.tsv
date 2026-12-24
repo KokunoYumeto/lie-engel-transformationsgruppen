@@ -1,0 +1,145 @@
+page of the print	printed	read	note	concerns
+12	$dy_1-y_1'\,dx_1'$	$dy_1-y_1'\,dx_1$	as in the display before it	German and English
+13	erfüllen; so muss	erfüllen, so muss		German only
+21	um eine Grösse von der Ordnung des $\Delta t$	höchstens um eine Grösse von der Ordnung des $\Delta t$	$\dfrac{dx}{dt}$ and $\dfrac{dy}{dt}$ may both vanish, as for the elements of a single point	German and English
+25	in den Punkt des Lothes	in den Fusspunkt des Lothes	as on p. 18; corrected by the authors, p. [555]	German and English
+26	Berührungsformation	Berührungstransformation	the syllable “trans” is missing	German and English
+27	$\dfrac{\partial Y}{\partial y}-P\dfrac{\partial X}{\partial x}=\varrho$	$\dfrac{\partial Y}{\partial y}-P\dfrac{\partial X}{\partial y}=\varrho$	the second equation of (29); corrected by the authors, p. [555]	German and English
+29	Ausdruck (31) für $y_1'$	Ausdruck (32) für $y_1'$	(31) gives $x_1$ and $y_1$	German and English
+33	nach $x,\,y_1,\,y_1'$	nach $x_1,\,y_1,\,y_1'$	(37) is solved for the new variables	German and English
+39	zuordnen, fallen	zuordnet, fallen		German only
+43	zu den Gleichungen (11)	zu den Gleichungen (13)	the system that results contains the equations $U=0$ as well	German and English
+45	dass heisst	das heisst		German only
+57	$\Phi_1=0,\ \Phi_2=0$	$\Psi_1=0,\ \Psi_2=0$	the two relations of this paragraph	German and English
+58	$\Delta=0,\ U=0$	$D=0,\ U=0$	so in the proposition on p. 59; corrected by the authors in Vol. III, p. [831]	German and English
+64	$y-a_1=0$	$y-b_1=0$	$\Omega_2=y-y_1$ and $y_1=b_1$	German and English
+65	um eine Grösse von der Ordnung des $\Delta t$	höchstens um eine Grösse von der Ordnung des $\Delta t$	as on p. 21: $\dfrac{dx}{dt}, \dfrac{dy}{dt}, \dfrac{dz}{dt}$ may all vanish	German and English
+66	unendlich benachbarter Punkt	unendlich benachbarte Punkt		German only
+70	$x^0,\,y^0,\,z^0$	$x_1^0,\,y_1^0,\,z_1^0$	the parameters of the family	German and English
+77	$d\gamma_1^2-dr^2$	$d\gamma_1^2-dr_1^2$	on the left side; the condition for the transformed spheres	German and English
+79	$\dfrac{\partial\Omega_{q+1}}{\partial z}$	$\dfrac{\partial\overline{\Omega}_{q+1}}{\partial z}$	in (3$'$), first line; a bar is missing	German and English
+83	$p_{\alpha_1}\cdots p_{\alpha_n}$	$p_{\alpha_1}\cdots p_{\alpha_q}$	the arguments of $W$ in (5)	German and English
+84	$p_\alpha\cdots p_{\alpha_q}$	$p_{\alpha_1}\cdots p_{\alpha_q}$	the first index is missing	German and English
+93	$\left[p_{\alpha_\varkappa}-\dfrac{\partial W}{\partial p_{\alpha_\varkappa}},\ p_{\alpha_{\mathfrak k}}-\dfrac{\partial W}{\partial p_{\alpha_{\mathfrak k}}}\right]$	$\left[p_{\alpha_\varkappa}-\dfrac{\partial W}{\partial x_{\alpha_\varkappa}},\ p_{\alpha_{\mathfrak k}}-\dfrac{\partial W}{\partial x_{\alpha_{\mathfrak k}}}\right]$	as in (14)	German and English
+96	$dz-p_1dx_n-\cdots$	$dz-p_1dx_1-\cdots$	the first term belongs to $x_1$	German and English
+96	$\Phi_1=0,\cdots\Phi_{n+1}$	$\Phi_1=0,\cdots\Phi_{n+1}=0$	$=0$ is missing at the end	German and English
+96	$\cdots+x_{\alpha_n}\dfrac{\partial W}{\partial x_{\alpha_n}}$	$\cdots+x_{\alpha_n}\dfrac{\partial W}{\partial x_{\alpha_n}}=0$	in (18), first line; corrected by the authors, p. [555]	German and English
+97	$\Phi_m(z,x_1\cdots x_n,p_1\cdots p_m)$	$\Phi_m(z,x_1\cdots x_n,p_1\cdots p_n)$	as in the first of these functions	German and English
+99	Berührungstransformationen (Göttinger	Berührungstransformationen“ (Göttinger	the closing quotation mark is missing	German and English
+99	$[z,X_i]=\sum_1^n{}^\nu\cdots$	$[z,X_i]=-\sum_1^n{}^\nu\cdots$	in (22), by the definition of the bracket	German and English
+106	des $n$-fach ausgedehnten Raumes $z,x_1\cdots x_n$	des $(n+1)$-fach ausgedehnten Raumes $z,x_1\cdots x_n$	$z,x_1, \dots, x_n$ are $n+1$ coordinates	German and English
+106	$n-l+1$	$2n-l+1$	an $M_l$ in the space of the $\infty^{2n+1}$ elements	German and English
+107	$t=t_0$	$t=t^0$	the same value of $t$ is written $t^0$ and $t_0$ here and on pp. 107 and 108	German and English
+109	$\infty^{n-1}$	$\infty^{n}$	the planes through a point; they have $n$ coordinates	German and English
+111	nun. wissen	nun wissen		German only
+115	$n=3$, $q=2$	$n=2$, $q=2$	also $n=2$, $q=1$ for Ampère; Legendre transforms surfaces of ordinary space	German and English
+119	$X_{\alpha_1}\cdots X_{\alpha_q},\ P_{\alpha_{q+1}}\cdots P_{\alpha_n}$	$P_{\alpha_1}\cdots P_{\alpha_q},\ X_{\alpha_{q+1}}\cdots X_{\alpha_n}$	by the identity before it	German and English
+122	$[P_i,Z)$	$[P_i,Z]$	a parenthesis for a bracket	German and English
+127	S. 92	S. 91	Theorem 10 stands on p. 91	German and English
+138	$\sum_1{}^iP_i(x,p)$	$\sum_1^n{}^iP_i(x,p)$	the upper limit is missing	German and English
+141	$\varrho=\dfrac{q_{n+1}}{q'_{n+1}}$	$\sigma=\dfrac{q_{n+1}}{q'_{n+1}}$	the factor is $\sigma$ in (36) and at the end of the paragraph, where it is compared with $\rho$; so also in (38). The authors, p. [555], put $\rho$ into (36) instead	German and English
+141	$q'_i=\dfrac{q_{n+1}}{\varrho}\cdot\Pi_i$	$q'_i=-\dfrac{q_{n+1}}{\sigma}\cdot\Pi_i$	by (37)	German and English
+148	eine jede der Zahlen $1,2\cdots n$	eine jede der Zahlen $1,2\cdots 2n$	$m=2n$ in the formulas of p. 83; for transformations $q\leqslant n$, as p. 150 shows	German and English
+148	$\Omega_n$	$\Omega_q$	in the last row of (M)	German and English
+150	$\dfrac{\partial\Omega_1}{\partial x_n}$	$\dfrac{\partial\Omega_q}{\partial x_n}$	last entry of the second determinant	German and English
+153	Gleichung (5)	die Gleichung nach (5)	(5) is the transformation itself	German and English
+154	$q_{n+1}'=q_{n+1}\cdot\varrho$, $q_i'=-q_{n+1}\cdot\varrho\,P_i$	$q_{n+1}'=\dfrac{q_{n+1}}{\varrho}$, $q_i'=-\dfrac{q_{n+1}}{\varrho}\,P_i$	by (6); so also in (38) of Chap. 5	German and English
+156	$\Omega_1=0$, $\Omega_q=0$	$\Omega_1=0,\cdots\Omega_q=0$	the dots are missing	German and English
+157	$dz'-p_1dx_1'-\cdots$	$dz'-p_1'dx_1'-\cdots$	a prime is missing	German and English
+163	$z-F(x_1\cdots x_n)$	$z-F(x_1\cdots x_n)=0$	in (13)	German and English
+163	$\dfrac{\partial F}{\partial x_1'}, \cdots\dfrac{\partial F}{\partial x_n'}$	$\dfrac{\partial\Phi}{\partial x_1'}, \cdots\dfrac{\partial\Phi}{\partial x_n'}$	in (13$'$)	German and English
+164	$\dfrac{\partial X_{q+1}}{\partial x_{q+1}}+p_{q+1}\dfrac{\partial X_{q+1}}{\partial z}\cdots$	$\left(\dfrac{\partial X_{q+1}}{\partial x_{q+1}}+p_{q+1}\dfrac{\partial X_{q+1}}{\partial z}\right)\cdots$	parentheses are missing, as in (22)	German and English
+167	$(\varkappa=1\cdots q)$	$(\varkappa=1\cdots n)$	in (26)	German and English
+167	$(n-q)$-fach	$(n+1-q)$-fach	$q$ equations in a space of $n+1$ dimensions; so also on p. 168	German and English
+167	$\Psi(z',x',p')$	$\Psi(z',x',p')=0$	$=0$ is missing	German and English
+168	$(n-q)$-fach	$(n+1-q)$-fach	twice in this proposition	German and English
+177	$x'_1\cdots x_n$	$x'_1\cdots x'_n$	a prime is missing	German and English
+177	für homogene Berührungstransformation durchführen	für homogene Berührungstransformationen durchführen	corrected by the authors, p. [555]; German	German and English
+179	$(i,\varkappa=1\cdots m)$	$(i,\varkappa=1\cdots r)$	there are $r$ functions $F$	German and English
+191	$i,\varkappa=1\cdots r$	$i,\varkappa=1\cdots r-1$	the $r$th function is $V$	German and English
+194	einen der beiden Werthe: $0$ oder $1$	einen der Werthe: $0$, $1$ oder $-1$	$(X_iP_i)=-1$	German and English
+204	$v_1\cdots v_r$	$w_1\cdots w_r$	so the second group is called throughout	German and English
+205	$q<r$ und $\leqq n$	$q\leqq r$ und $\leqq 2n-r$	$q=r$ for an involution system; the form with $m$ pairs needs $m+q\leqslant n$, where $2m+q=r$	German and English
+205	dàss	dass		German only
+208	$i=1\cdots m;\ \varkappa=1\cdots m+q$	$i=1\cdots m+q;\ \varkappa=1\cdots m$	here and in the next display	German and English
+209	$X_1\cdots X_m$, $P_1\cdots P_{m+q}$	$X_1\cdots X_{m+q}$, $P_1\cdots P_m$	likewise $Y_1, \dots, Y_{m+q}$, $Q_1, \dots, Q_m$	German and English
+211	$V'_{r+1}\cdots V'_{r_1}$ $V''_{r_1+1}\cdots$	$V'_{r+1}\cdots V'_{r_1},\ V''_{r_1+1}\cdots$	a comma is missing at the end of a line; German	German and English
+211	$V''_{r_2+1}\cdots V^{(l)}_{r_l}$	$V'''_{r_2+1}\cdots V^{(l)}_{r_l}$	the third row has three primes	German and English
+211	Da näm-	Da nämlich	at the end of a line; German	German and English
+212	$(V_iV'_\varkappa)_{nq}$	$(V_iV'_\varkappa)_{yq}$	in (5)	German and English
+221	$p_1\cdots p_r$	$p_1\cdots p_n$	there are $n$ variables $p$	German and English
+227	$q<r$	$q\leqq r$	$q=r$ for an involution system	German and English
+230	$U_{r_2+1}''\cdots U_{r_3}'''$	$U_{r_2+1}'''\cdots U_{r_3}'''$	the third row has three primes	German and English
+230	$r_l>r$	$r_l\geqq r$	$l$ can be zero	German and English
+239	$|P_1X_1|=1=|P_1\Omega|=0$	$|P_1X_1|=1=|\Omega X_1|=0$	$P_1\equiv\Omega$ is put into $|P_1X_1|$	German and English
+240	das das vollständige	dass das vollständige		German only
+240	$|P_1P_2|=|P_1X_2|=|X_1X_2|=0$	$|P_1P_2|=|P_1X_2|=|X_1P_2|=|X_1X_2|=0$	in (18); (19) uses the relation that is missing	German and English
+240	$|P_iP_\varkappa|,\ |X_iX_\varkappa|\ (i,\varkappa=1\cdots r)$	$|P_iP_j|,\ |X_\pi X_\varkappa|\ (i,j=1\cdots m+q;\ \pi,\varkappa=1\cdots m)$	in (20); corrected by the authors in Vol. III, p. [831]	German and English
+242	welche die Gleichungen (21) identisch erfüllen	welche die Gleichungen (22) identisch erfüllen	(22) are the conditions for the $w_{i\kappa}$	German and English
+246	$(X_1F)\dfrac{\partial F}{\partial\varphi_\varkappa}$	$(X_1\varphi_\varkappa)\dfrac{\partial F}{\partial\varphi_\varkappa}$	in (31)	German and English
+248	$i,\varkappa=l\cdots r$	$i,\varkappa=1\cdots r$	the letter $l$ for the number 1	German and English
+256	$\equiv W(z,x,p)=0$	$\equiv-W(z,x,p)=0$	by (6)	German and English
+265	der zugehörigen Polargruppen	der zugehörigen Polargruppe	a function group has one polar group	German and English
+275	Abhandlungen des	Abhandlungen der	wrong gender of the article	German and English
+276	$z,\ x',\ p'$	$z',\ x',\ p'$	the new variables have primes	German and English
+282	hervorgehen. auf dieselben	hervorgehen; auf dieselben		German only
+284	gestaltet	gestattet	“shaped” for “admits”	German and English
+287	$(Uf)_{xp}-U\dfrac{\partial f}{\partial z}$	$[Uf]-U\dfrac{\partial f}{\partial z}$	by (8) of Chap. 14: the term $\sum p_i\dfrac{\partial U}{\partial p_i}\cdot\dfrac{\partial f}{\partial z}$ is missing; so in all formulas of this section on pp. 287 to 291	German and English
+288	$p'_i=P_i(x,p)$	$\bar p_i=P_i(x,p)$	as in the equations that follow	German and English
+289	$(Uf)_{xp}-U\dfrac{\partial f}{\partial z}$	$[Uf]-U\dfrac{\partial f}{\partial z}$	as on p. 287	German and English
+289	$(Uf)_{xp}-U\dfrac{\partial f}{\partial z}$	$[Uf]-U\dfrac{\partial f}{\partial z}$	as on p. 287	German and English
+291	$(\Phi,f)_{xp}-\Phi\dfrac{\partial f}{\partial z}$	$[\Phi,f]-\Phi\dfrac{\partial f}{\partial z}$	in (9), as on p. 287	German and English
+291	grösser als $2$; $(\varkappa>2)$	grösser als $1$; $(\varkappa>1)$	the quantities begin with $X_2$, $P_2$	German and English
+302	$(K_iK_j)=\sum_1^rc_{ijs}K_s$	$(K'_iK'_j)=\sum_1^r{}^sc_{ijs}K'_s$	the primes are missing, and the index of summation	German and English
+314	$p_1\cdot\cdot\, p_n$	$p_1\cdots p_n$	the first dot has not printed; German	German and English
+323	$[V_\varkappa f]_{\bar z\bar x\bar p}-V_\varkappa\dfrac{\partial f}{\partial\bar z}$	$[V_jf]_{\bar z\bar x\bar p}-V_j\dfrac{\partial f}{\partial\bar z}$	$j$ is the index of summation	German and English
+326	die charakteristische Function $z$	die charakteristische Function $-z$	by (16); the group is the same	German and English
+328	$(\varkappa=1\cdots r$	$(\varkappa=1\cdots r)$	the parenthesis is not closed	German and English
+333	(1)	(3)	the number of these equations in this chapter	German and English
+360	$\dfrac{\partial f}{\partial H_s},\ \dfrac{\partial f}{\partial\mathfrak H_s}$	$\dfrac{\partial f}{\partial H_\varkappa},\ \dfrac{\partial f}{\partial\mathfrak H_\varkappa}$	the second index of $c_{i\kappa s}$ belongs to the derivative	German and English
+365	$x_1p_2$	$-x_1p_2$	only then do the brackets of p. 363 hold; the group is the same	German and English
+374	$X_1f+L_1f,\ \cdots\ X_rf+L_rf$	$U_1f+L_1f,\ \cdots\ U_rf+L_rf$	so the group in the $u$ is called	German and English
+374	$\bar\lambda_{\varkappa i}(\mathfrak u_1\cdots\mathfrak u_n)$	$\bar v_{\varkappa i}(\mathfrak u_1\cdots\mathfrak u_n)$	$U_\kappa f$ has the coefficients $v_{\kappa i}$	German and English
+377	$(r-n)$-gliedrigen	$(r-n-1)$-gliedrigen	the group leaves one of $\infty^{n+1}$ element-$M_n$ invariant	German and English
+378	$p_i\dfrac{\partial X_i}{\partial z}$	$p_\nu\dfrac{\partial X_i}{\partial z}$	differentiation with respect to $x_\nu$, and $\dfrac{\partial z}{\partial x_\nu}=p_\nu$	German and English
+387	$c'_{i\varkappa s}$	$c'_{\varkappa js}$	twice here and once two displays later	German and English
+390	$v\dfrac{\partial u}{\partial z}$	$y\dfrac{\partial u}{\partial z}$	in (1)	German and English
+392	$\gamma(x,z,y)$	$\beta(x,z,y)$	in (3$'$); $\gamma$ is the coefficient of $\dfrac{\partial f}{\partial z}$	German and English
+396	$\dfrac{\partial\xi_\varkappa}{\partial x'},\ \dfrac{\partial\xi_\varkappa}{\partial z'},\ \dfrac{\partial\xi_\varkappa}{\partial y'}$	$\dfrac{\partial\xi_\varkappa}{\partial x},\ \dfrac{\partial\xi_\varkappa}{\partial z},\ \dfrac{\partial\xi_\varkappa}{\partial y}$	$\xi_\kappa$ does not contain $x',z',y'$	German and English
+403	$z=\gamma\bar x+\delta z+\nu$	$z=\gamma\bar x+\delta\bar z+\nu$	in (10)	German and English
+403	$Bf=\mathfrak x(x,z,\bar y)\dfrac{\partial f}{\partial\bar x}+\mathfrak z(\bar x,z,\bar y)\dfrac{\partial f}{\partial z}+\mathfrak y(x,z,\bar y)\dfrac{\partial f}{\partial\bar y}=Bf$	$Bf=\mathfrak x(\bar x,\bar z,\bar y)\dfrac{\partial f}{\partial\bar x}+\mathfrak z(\bar x,\bar z,\bar y)\dfrac{\partial f}{\partial\bar z}+\mathfrak y(\bar x,\bar z,\bar y)\dfrac{\partial f}{\partial\bar y}=\bar Bf$	several bars are missing	German and English
+403	$\bar x,z,\bar y$	$\bar x,\bar z,\bar y$	the bar over $z$ is missing	German and English
+406	$Af$ und $Bf$	$A_1f$ und $A_2f$	so named just above	German and English
+409	wenn $\mathfrak G$ die Form	wenn $\overline{\mathfrak G}$ die Form	$(\mathfrak A)$ and $(\mathfrak B)$ are the two forms of $\overline{\mathfrak G}$	German and English
+415	$\beta_1$, $\gamma_1$	$\beta_2$, $\gamma_2$	here and in $B=-\beta_1$, $3C=-\gamma_1$	German and English
+420	$\eta(x,z)q$	$\eta(x,z)r$	$r=\dfrac{\partial f}{\partial z}$	German and English
+422	von der zweiten und von höherer Ordnung	von der ersten und von höherer Ordnung	as in (21$'$)	German and English
+427	$\xi_2p+\eta_2p+z^2r$	$\xi_2p+\eta_2q+z^2r$	$\eta_2$ is the coefficient of $q$	German and English
+430	$((RV)U)-2(VR)-2(RV)$	$((RV)U)-2(VR)-2(RV)=0$	the right side is missing	German and English
+433	deren Glieder	deren Glieder erster Ordnung	as in the theorems before it; corrected by the authors in Vol. III, p. [831]	German and English
+435	nicht die Form (3)	nicht die Form (2)	$p+r$ does not have the form (3); a transformation (2) takes the form (3) when a multiple of $r$, which belongs to $g$, is subtracted	German and English
+437	$\dfrac{d^2y}{dx^2}$	$\dfrac{d^2z}{dx^2}$	$z$ is the function of $x$	German and English
+438	$z'''$	$-3z'''$	the value of the determinant; the conclusion stands	German and English
+440	$1,\ \mathfrak z\sqrt{\mathfrak y},\ \sqrt{\mathfrak y}$	$1,\ \mathfrak x\sqrt{\mathfrak y},\ \sqrt{\mathfrak y}$	in (9); corrected by the authors in Vol. III, p. [831]	German and English
+447	$x_1-x_2,\ y_1-y_2,\ z_1-z_2$	$x_2-x_1,\ y_2-y_1,\ z_2-z_1$	to agree in sign with the other three and with the next display	German and English
+464	$1,\ x_i,\ y_i,\ x_ix_\varkappa,\ x_iy_\varkappa,\ y_iy_\varkappa,\ z^2$	$1,\ x_i,\ y_i,\ z,\ x_ix_\varkappa,\ x_iy_\varkappa,\ y_iy_\varkappa,\ x_iz,\ y_iz,\ z^2$	as in the table (5) that follows	German and English
+470	$\infty^{n-1}$ Richtungen	$\infty^{2n-1}$ Richtungen	as in the propositions before and after it	German and English
+472	$\cdots-\alpha''_{ii}zq_i$	$\cdots-\alpha''_{ii}zq_i+\cdots$	only the terms of first order are written down	German and English
+478	$(x_i+\alpha_\varkappa z)(y_\varkappa+\beta_\varkappa z)$	$(x_i+\alpha_iz)(y_\varkappa+\beta_\varkappa z)$	in (16)	German and English
+479	$y_i+\mu_iz^2+\cdots$	$y_i+\mu_iz+\cdots$	as in the list of functions just above	German and English
+481	$s>2$	$s\geqq2$	the value found is $s=2$	German and English
+485	$\cdots p_\nu+\cdots q_\nu$ in the four sums	$\cdots p_i+\cdots q_i$	in (21)	German and English
+486	$2n+1$ Transformationen erster Ordnung	$n(2n+1)$ Transformationen erster Ordnung	their number; with the other $2n+1$ they make $(n+1)(2n+1)$	German and English
+488	$\mathfrak a_j^\varkappa=\mathfrak b_j^\varkappa=\mathfrak c_j^\varkappa=\mathfrak d_j^\varkappa=0$	$\mathfrak a_j^\varkappa=\mathfrak d_j^\varkappa=0$, and $\mathfrak b_j^\varkappa=\mathfrak c_j^\varkappa=0$ for $j>1$	for $j=1$ only the sum is determined; the result is the same	German and English
+500	$z-z^0$	$z-z^0-\sum_1^n{}^\nu y_\nu^0(x_\nu-x_\nu^0)$	as on p. 535; the terms of first order must leave $dz-\sum y_\nu dx_\nu=0$ invariant	German and English
+508	$(NV)=2U$	$(NV)=U$	in (49)	German and English
+512	$x_i=y_i=z$	$x_i=y_i=z=0$	$=0$ is missing	German and English
+519	$\mathfrak c_{n+2,2}$	$\mathfrak c_{n+1,2}$	in (67)	German and English
+520	geht jeder Punkt … mindestens durch eine Element-$M_n$	geht durch jeden Punkt … mindestens eine Element-$M_n$	the element-$M_n$ goes through the point	German and English
+527	$x_1\cdots y_n,\ y_1\cdots y_n$	$x_1\cdots x_n,\ y_1\cdots y_n$	the $x$ end with $x_n$	German and English
+529	$\sum_1^n{}^i$	$\sum_1^n{}^\nu$	in (5$''$), second line	German and English
+535	$z-z_0$	$z-z^0$	the index stands above, as in $x_i^0$	German and English
+535	$-V\dfrac{\partial U}{\partial\bar z}$	$+V\dfrac{\partial U}{\partial\bar z}$	as in the old variables; corrected by the authors in Vol. III, p. [831]	German and English
+541	mindestens eine charakteristische $(s-1)$-ter Stufe	mindestens eine charakteristische Function $(s-1)$-ter Stufe	a word is missing; German	German and English
+554	$i_\varkappa=1\cdots m$	$i_\varkappa=1\cdots m_\varkappa$	as in the last display of the theorem	German and English
+554	$N=1$	$\overline N=1$	as in (30)	German and English

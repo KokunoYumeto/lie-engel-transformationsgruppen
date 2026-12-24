@@ -1,0 +1,11 @@
+page of the print	remark
+86	One case is missing here: the elements of the plane $z=0$ itself, given by $z=p_1=p_2=0$, also form an element-$M_2$ of this kind. Page 84 had named it. The same exception, $z=p_1=\cdots =p_n=0$, belongs to the statements on pp. 110 and 111, where every system of $n+1$ equations that contains $z=0$ is given a form in which only the ratios of the $p$ occur.
+120	The relation $[P_i,P_\kappa]=0$, proved in (7$'$), belongs here as well. It is used on p. 123, where (8) is cited.
+160	That $D^0$ vanishes identically shows directly only that those $n$-rowed determinants vanish which contain one column from each of the $n$ pairs. The others vanish as well because $X_1, \dots, X_n$ are in involution: $n$ independent rows in involution always have a nonvanishing determinant of the kind named (pp. 95 f.).
+200	Here and in the same relations on pp. 202, 220, 238, 243 and 244, $(P_iX_\kappa)=0$ holds only for $i\neq\kappa$. The formula $\bigl(\frac{P_i}{P_\kappa}X_i\bigr)=\frac1{P_\kappa}$ on p. 216 also requires $i\neq\kappa$.
+206	This proposition is not true in general. The group $p_1,x_1,x_2,x_3$ contains the subgroup $x_1,\ x_1x_2+x_3$, an involution system. In every canonical form of the group two functions in involution include a function of $x_2,x_3$ alone, the excellent functions of the group, and the subgroup contains none.
+385	In $\xi_{\kappa j}$ and $\pi_{\kappa j}$ the index $j$ runs from $1$ to $n$.
+446	If the plane is parallel to the $z_1$-axis, this point lies infinitely far. In a plane $x_1=\mathrm{const.}$ there are no straight lines of the family (19); there the $\infty^1$ parallel straight lines on which $x_1$ is constant and $z_1+x_1y_1$ is constant have to be added, which satisfy (20) as well.
+464	For $\mu=\nu$ the expression (4) vanishes as well, since $\alpha_\mu=az^\mu$ and $\beta_\nu=bz^\nu$ give $(\mu-\nu)\,ab\,z^{\mu+\nu-1}$. The expansion of $\{W_1W_2\}$ then begins with a term of higher order.
+546	For $m=2$ the factor $\frac12(2-m)$ is zero. The bracket $\{ZW\}$ is then of a higher grade or vanishes identically.
+552	The functions $V_{i_\kappa}^{(\kappa)}$ are those called $W_{i_\kappa}^{(\kappa)}$ on p. 550.

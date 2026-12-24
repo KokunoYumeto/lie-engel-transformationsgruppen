@@ -5,7 +5,7 @@
 \usepackage[german,english,shorthands=off]{babel}
 \usepackage{amsmath,amssymb}
 \usepackage[protrusion=true,expansion=false]{microtype}
-\usepackage{tikz,adjustbox}
+\usepackage{tikz,adjustbox,graphicx}
 \usepackage[a4paper,left=20.5mm,right=20.5mm,top=17.5mm,bottom=17.5mm]{geometry}
 \usepackage{xcolor,booktabs,longtable,array,multicol,xurl}
 \definecolor{Ink}{HTML}{182D3E}
@@ -14,7 +14,7 @@
 \definecolor{Hairline}{HTML}{A8BCC0}
 \definecolor{Reading}{HTML}{A04119}
 \colorlet{FlowBlue}{Sea}\colorlet{FlowInk}{Ink}\colorlet{FlowRule}{Hairline}
-\usepackage[unicode,bookmarksopen=true,bookmarksopenlevel=0,hidelinks,plainpages=false,pdfpagelabels,hypertexnames=false,hyperfootnotes=false,pdfpagemode=UseOutlines]{hyperref}
+\usepackage[unicode,bookmarksopen=true,bookmarksopenlevel=0,colorlinks=true,linkcolor=Sea,urlcolor=Sea,plainpages=false,pdfpagelabels,hypertexnames=false,hyperfootnotes=false,pdfpagemode=UseOutlines]{hyperref}
 \usepackage{bookmark}
 \renewcommand*{\HyperDestNameFilter}[1]{Lie-III-bilingual-#1}
 \pdfinfoomitdate=1
@@ -63,11 +63,11 @@
 \newcommand{\EDNote}[4]{\EDMark{#1}{#3}\PrintNote{#1}{#2\,#3}{#4}}
 \newcommand{\GuideRow}[4]{%
  \noindent\makebox[.083\linewidth][l]{\color{Ochre}\sffamily\small #1}%
- \parbox[t]{.678\linewidth}{\raggedright #2}\hfill
+ \parbox[t]{.678\linewidth}{\raggedright #2\strut}\hfill
  \makebox[.10\linewidth][r]{#3}\makebox[.109\linewidth][r]{#4}\par\vspace{4.4pt}}
 \newcommand{\SectionLine}[1]{\par\addvspace{8pt}\noindent{\sffamily\bfseries\color{Ink}#1}\par\nobreak\smallskip}
 \newcommand{\GP}[1]{\Go{#1}{\PageFor{#1}}}
-\newcommand{\IndexBottom}{\par\vfill\Rule\medskip\noindent{\small\sffamily\Go{\FrontKey}{Title}\quad\Go{\GuideOne}{Contents}\quad\Go{\GuideTwo}{Later chapters}\quad\Go{\NotesKey}{Notation}\quad\Go{\GlossKey}{Glossary}\hfill\thepage\par}}
+\newcommand{\IndexBottom}{\par\vfill\Rule\medskip\noindent{\small\sffamily\Go{\FrontKey}{Title}\quad\Go{\GuideOne}{Contents}\quad\Go{\GuideTwo}{Later chapters}\quad\Go{\NotesKey}{Notation}\quad\Go{\GlossKey}{Glossary}\quad\Go{lie-III-misprints}{Misprints}\quad\Go{lie-III-translation}{Translation}\hfill\thepage\par}}
 \newcommand{\SetBookLanguage}[7]{%
  \def\ThisPrefix{#1-S-}\def\Twin{#2}\def\LangName{#3}\def\TwinName{#4}%
  \def\ChapterWord{#5}\def\PartWord{#6}\def\PropWord{#7}}
@@ -79,17 +79,18 @@
  {\raggedright\small\noindent#5\par}}
 \newcommand{\EDOpening}[1]{\par\bigskip\Needspace{5\baselineskip}\noindent{\Large\color{Ink}#1}\par\nobreak\medskip}
 
-\hypersetup{pdftitle={Sophus Lie, Theory of Transformation Groups, volume III. AI-transcribed German original and English AI translation},
+\hypersetup{pdftitle={Sophus Lie with Friedrich Engel, Theorie der Transformationsgruppen (Theory of Transformation Groups), volume III (1893). AI-transcribed original text with an AI translation into English},
  pdfauthor={Sophus Lie, with the collaboration of Friedrich Engel},
- pdfsubject={B. G. Teubner, Leipzig, 1893. AI-transcribed German original and English AI translation. Generated under the coordination of Floris Alderliefste.},
+ pdfsubject={B. G. Teubner, Leipzig, 1893. German original, transcribed by AI, and English AI translation. Generated under the coordination of Floris Alderliefste.},
  pdfcreator={pdfLaTeX},pdfdisplaydoctitle=true,pdfstartview=FitH}
 \def\BookName{LIE \& ENGEL\enspace III}
 \def\FrontKey{lie-III-title}\def\GuideOne{lie-III-contents}\def\GuideTwo{lie-III-later}
 \def\NotesKey{lie-III-notation}\def\GlossKey{lie-III-terms}
 \begin{document}
+\frenchspacing
 \pdflinkmargin=0.25pt\relax
 \Book{lie-III-title}{0}{Sophus Lie with Friedrich Engel}
-\noindent\Series{BILINGUAL READING COPY}\hfill{\small\sffamily\color{Sea}LEIPZIG\enspace 1893}\par
+\noindent\Series{GERMAN AND ENGLISH}\hfill{\small\sffamily\color{Sea}LEIPZIG\enspace 1893}\par
 \vspace*{16mm}
 \noindent{\LARGE\color{Ink}Sophus Lie}\par\smallskip
 \noindent{\large With the collaboration of Friedrich Engel}\par
@@ -99,8 +100,8 @@
 \noindent\Series{VOLUME III}\par\medskip
 \noindent{\Large\raggedright Finite continuous groups and the foundations of geometry\par}
 \vspace{10mm}\Rule
-\ReadingChoice{lie-tg-III-de-S-I}{AI-transcribed original}{German. B.\ G.\ Teubner, 1893.}{\PageFor{lie-tg-III-de-S-I}}
-\ReadingChoice{lie-tg-III-en-S-I}{English translation}{AI translation of the German text}{\PageFor{lie-tg-III-en-S-I}}
+\ReadingChoice{lie-tg-III-de-S-I}{German original}{B.\ G.\ Teubner, 1893. Transcribed by AI.}{\PageFor{lie-tg-III-de-S-I}}
+\ReadingChoice{lie-tg-III-en-S-I}{English translation}{Translated by AI}{\PageFor{lie-tg-III-en-S-I}}
 \vspace{9pt}\noindent Select a printed number in the margin to switch languages at that passage.\par\vspace{11mm}
 \noindent\begin{minipage}[t]{.53\linewidth}\Series{CONTENTS}\par\medskip
 \large\raggedright
@@ -108,12 +109,14 @@
 \Go{\GuideTwo}{Chapters 14--29 and indexes}
 \end{minipage}\hfill\begin{minipage}[t]{.41\linewidth}
 \Series{EDITORIAL APPENDIX}\par\medskip
-\large\raggedright\Go{\NotesKey}{Notation and conventions}\par\smallskip
+\large\raggedright\Go{\NotesKey}{Notation}\par\smallskip
 \Go{\GlossKey}{German--English glossary}\par\smallskip
-\Go{lie-III-sources}{Sources and readings}\end{minipage}\par
+\Go{lie-III-misprints}{Misprints and remarks}\par\smallskip
+\Go{lie-III-translation}{How the English was made}\par\smallskip
+\Go{lie-III-sources}{Text, sources and credits}\end{minipage}\par
 \vfill\Rule\medskip
 \begingroup\small\noindent
-This edition keeps the numbering and notation of the print. \textcolor{Reading}{Russet type} indicates an uncertain reading. For a doubtful formula, consult the printed page.\par\medskip
+The English follows the terms and the notation of Joël Merker's English translation of Volume~I (arXiv:1003.3202; Springer, 2015), so that the three volumes can be read as one work. It is a separate translation, made by AI, and Merker has neither made nor reviewed it. The German keeps the notation and the misprints of the print; a small circle {\color{Ochre}\raisebox{.72ex}{\scalebox{.62}{$\circ$}}} in either text leads to the list of misprints and remarks.\par\medskip
 \noindent Generated under the coordination of Floris Alderliefste.\par\endgroup
 \clearpage\Book{lie-III-contents}{0}{Chapters 1--13}\Banner{VOLUME III \enspace / \enspace CONTENTS}{Chapters 1--13}
 \noindent{\small\sffamily\color{Ink}The numbers give PDF pages.\hfill\bfseries ORIGINAL\hspace{14pt} ENGLISH}\par\smallskip\Rule\medskip
@@ -122,8 +125,8 @@ This edition keeps the numbering and notation of the print. \textcolor{Reading}{
 \GuideRow{}{\Go{lie-tg-III-en-S-V}{Preface}}{\GP{lie-tg-III-de-S-V}}{\GP{lie-tg-III-en-S-V}}
 \GuideRow{}{\Go{lie-tg-III-en-S-XXVI}{Printed table of contents}}{\GP{lie-tg-III-de-S-XXVI}}{\GP{lie-tg-III-en-S-XXVI}}
 
-\vskip3pt \GuideRow{I}{{\bfseries \Go{lie-tg-III-en-Abth-I}{The Finite Continuous Groups of the Straight Line and the Plane}}}{\GP{lie-tg-III-de-Abth-I}}{\GP{lie-tg-III-en-Abth-I}}\nopagebreak
-\GuideRow{1}{\Go{lie-tg-III-en-Kap-1}{Determination of All Finite Continuous Transformation Groups of the Simply Extended Manifold}}{\GP{lie-tg-III-de-Kap-1}}{\GP{lie-tg-III-en-Kap-1}}
+\vskip3pt \GuideRow{I}{{\bfseries \Go{lie-tg-III-en-Abth-I}{The Finite Continuous Groups of the Straight Line and of the Plane}}}{\GP{lie-tg-III-de-Abth-I}}{\GP{lie-tg-III-en-Abth-I}}\nopagebreak
+\GuideRow{1}{\Go{lie-tg-III-en-Kap-1}{Determination of All Finite Continuous Transformation Groups of the Once-Extended Manifold}}{\GP{lie-tg-III-de-Kap-1}}{\GP{lie-tg-III-en-Kap-1}}
 \GuideRow{2}{\Go{lie-tg-III-en-Kap-2}{Determination of All Subgroups of the General Projective Group on the Straight Line and of the General Linear Homogeneous Group in the Plane}}{\GP{lie-tg-III-de-Kap-2}}{\GP{lie-tg-III-en-Kap-2}}
 \GuideRow{3}{\Go{lie-tg-III-en-Kap-3}{Determination of All Finite Continuous Groups of Point Transformations of the Plane}}{\GP{lie-tg-III-de-Kap-3}}{\GP{lie-tg-III-en-Kap-3}}
 \GuideRow{4}{\Go{lie-tg-III-en-Kap-4}{Classification of the Finite Continuous Groups of Point Transformations of the Plane}}{\GP{lie-tg-III-de-Kap-4}}{\GP{lie-tg-III-en-Kap-4}}
@@ -131,11 +134,11 @@ This edition keeps the numbering and notation of the print. \textcolor{Reading}{
 \GuideRow{6}{\Go{lie-tg-III-en-Kap-6}{Determination of All Linear Homogeneous Groups in Three Variables}}{\GP{lie-tg-III-de-Kap-6}}{\GP{lie-tg-III-en-Kap-6}}
 
 \vskip3pt \GuideRow{II}{{\bfseries \Go{lie-tg-III-en-Abth-II}{The Finite Continuous Groups of Ordinary Space}}}{\GP{lie-tg-III-de-Abth-II}}{\GP{lie-tg-III-en-Abth-II}}\nopagebreak
-\GuideRow{7}{\Go{lie-tg-III-en-Kap-7}{Determination of All Primitive Groups of Triply Extended Space}}{\GP{lie-tg-III-de-Kap-7}}{\GP{lie-tg-III-en-Kap-7}}
-\GuideRow{8}{\Go{lie-tg-III-en-Kap-8}{Determination of Certain Imprimitive Groups of Triply Extended Space}}{\GP{lie-tg-III-de-Kap-8}}{\GP{lie-tg-III-en-Kap-8}}
+\GuideRow{7}{\Go{lie-tg-III-en-Kap-7}{Determination of All Primitive Groups of Thrice-Extended Space}}{\GP{lie-tg-III-de-Kap-7}}{\GP{lie-tg-III-en-Kap-7}}
+\GuideRow{8}{\Go{lie-tg-III-en-Kap-8}{Determination of Certain Imprimitive Groups of Thrice-Extended Space}}{\GP{lie-tg-III-de-Kap-8}}{\GP{lie-tg-III-en-Kap-8}}
 
 \vskip3pt \GuideRow{III}{{\bfseries \Go{lie-tg-III-en-Abth-III}{The Projective Groups of Ordinary Space}}}{\GP{lie-tg-III-de-Abth-III}}{\GP{lie-tg-III-en-Abth-III}}\nopagebreak
-\GuideRow{9}{\Go{lie-tg-III-en-Kap-9}{Curves and Surfaces of Ordinary Space Which Admit Projective Groups}}{\GP{lie-tg-III-de-Kap-9}}{\GP{lie-tg-III-en-Kap-9}}
+\GuideRow{9}{\Go{lie-tg-III-en-Kap-9}{Curves and Surfaces of Ordinary Space That Admit Projective Groups}}{\GP{lie-tg-III-de-Kap-9}}{\GP{lie-tg-III-en-Kap-9}}
 \GuideRow{10}{\Go{lie-tg-III-en-Kap-10}{The Projective Group of a Surface of Second Degree in Ordinary Space}}{\GP{lie-tg-III-de-Kap-10}}{\GP{lie-tg-III-en-Kap-10}}
 \GuideRow{11}{\Go{lie-tg-III-en-Kap-11}{The Group of Euclidean Movements and Similitudes}}{\GP{lie-tg-III-de-Kap-11}}{\GP{lie-tg-III-en-Kap-11}}
 \GuideRow{12}{\Go{lie-tg-III-en-Kap-12}{The Primitive Projective Groups of Ordinary Space}}{\GP{lie-tg-III-de-Kap-12}}{\GP{lie-tg-III-en-Kap-12}}
@@ -146,24 +149,24 @@ This edition keeps the numbering and notation of the print. \textcolor{Reading}{
 
 \vskip3pt \GuideRow{IV}{{\bfseries \Go{lie-tg-III-en-Abth-IV}{Investigations on Various Kinds of Groups of $n$-Times Extended Space}}}{\GP{lie-tg-III-de-Abth-IV}}{\GP{lie-tg-III-en-Abth-IV}}\nopagebreak
 \GuideRow{14}{\Go{lie-tg-III-en-Kap-14}{Groups Equally Composed with Certain Projective Groups}}{\GP{lie-tg-III-de-Kap-14}}{\GP{lie-tg-III-en-Kap-14}}
-\GuideRow{15}{\Go{lie-tg-III-en-Kap-15}{General Observations on Certain Primitive Projective Groups of $n$-Times Extended Space}}{\GP{lie-tg-III-de-Kap-15}}{\GP{lie-tg-III-en-Kap-15}}
-\GuideRow{16}{\Go{lie-tg-III-en-Kap-16}{Determination of All Finite Continuous Groups of the $R_n$ Which Are as Transitive as Possible}}{\GP{lie-tg-III-de-Kap-16}}{\GP{lie-tg-III-en-Kap-16}}
-\GuideRow{17}{\Go{lie-tg-III-en-Kap-17}{Groups of the $R_n$ with an Invariant Equation of the Form:}}{\GP{lie-tg-III-de-Kap-17}}{\GP{lie-tg-III-en-Kap-17}}
+\GuideRow{15}{\Go{lie-tg-III-en-Kap-15}{Generalities on Certain Primitive Projective Groups of $n$-Times Extended Space}}{\GP{lie-tg-III-de-Kap-15}}{\GP{lie-tg-III-en-Kap-15}}
+\GuideRow{16}{\Go{lie-tg-III-en-Kap-16}{Determination of All Finite Continuous Groups of $R_n$ That Are as Transitive as Possible}}{\GP{lie-tg-III-de-Kap-16}}{\GP{lie-tg-III-en-Kap-16}}
+\GuideRow{17}{\Go{lie-tg-III-en-Kap-17}{Groups of $R_n$ with an Invariant Equation of the Form $\sum f_{k\nu}(x_1, \dots, x_n)\,dx_k\,dx_\nu = 0$}}{\GP{lie-tg-III-de-Kap-17}}{\GP{lie-tg-III-en-Kap-17}}
 \GuideRow{18}{\Go{lie-tg-III-en-Kap-18}{Some Properties of the Groups Found in the Preceding Chapter}}{\GP{lie-tg-III-de-Kap-18}}{\GP{lie-tg-III-en-Kap-18}}
 \GuideRow{19}{\Go{lie-tg-III-en-Kap-19}{The Real Groups}}{\GP{lie-tg-III-de-Kap-19}}{\GP{lie-tg-III-en-Kap-19}}
 
 \vskip3pt \GuideRow{V}{{\bfseries \Go{lie-tg-III-en-Abth-V}{Investigations on the Foundations of Geometry}}}{\GP{lie-tg-III-de-Abth-V}}{\GP{lie-tg-III-en-Abth-V}}\nopagebreak
-\GuideRow{20}{\Go{lie-tg-III-en-Kap-20}{Determination of All Groups of $R_3$ for Which Two Points Have One and Only One Invariant, Whereas More Than Two Points Have No Essential Invariant}}{\GP{lie-tg-III-de-Kap-20}}{\GP{lie-tg-III-en-Kap-20}}
+\GuideRow{20}{\Go{lie-tg-III-en-Kap-20}{Determination of All Groups of $R_3$ for Which Two Points Have One and Only One Invariant, While More than Two Points Have No Essential Invariant}}{\GP{lie-tg-III-de-Kap-20}}{\GP{lie-tg-III-en-Kap-20}}
 \GuideRow{21}{\Go{lie-tg-III-en-Kap-21}{Critique of Helmholtz's Investigations}}{\GP{lie-tg-III-de-Kap-21}}{\GP{lie-tg-III-en-Kap-21}}
-\GuideRow{22}{\Go{lie-tg-III-en-Kap-22}{First Solution of the Riemann-Helmholtz Problem}}{\GP{lie-tg-III-de-Kap-22}}{\GP{lie-tg-III-en-Kap-22}}
-\GuideRow{23}{\Go{lie-tg-III-en-Kap-23}{Second Solution of the Riemann-Helmholtz Problem}}{\GP{lie-tg-III-de-Kap-23}}{\GP{lie-tg-III-en-Kap-23}}
+\GuideRow{22}{\Go{lie-tg-III-en-Kap-22}{First Solution of the Riemann–Helmholtz Problem}}{\GP{lie-tg-III-de-Kap-22}}{\GP{lie-tg-III-en-Kap-22}}
+\GuideRow{23}{\Go{lie-tg-III-en-Kap-23}{Second Solution of the Riemann–Helmholtz Problem}}{\GP{lie-tg-III-de-Kap-23}}{\GP{lie-tg-III-en-Kap-23}}
 \GuideRow{24}{\Go{lie-tg-III-en-Kap-24}{Critique of Some Recent Investigations on the Foundations of Geometry}}{\GP{lie-tg-III-de-Kap-24}}{\GP{lie-tg-III-en-Kap-24}}
 
 \vskip3pt \GuideRow{VI}{{\bfseries \Go{lie-tg-III-en-Abth-VI}{General Considerations on Finite Continuous Groups}}}{\GP{lie-tg-III-de-Abth-VI}}{\GP{lie-tg-III-en-Abth-VI}}\nopagebreak
 \GuideRow{25}{\Go{lie-tg-III-en-Kap-25}{The Fundamental Theorems of Group Theory}}{\GP{lie-tg-III-de-Kap-25}}{\GP{lie-tg-III-en-Kap-25}}
-\GuideRow{26}{\Go{lie-tg-III-en-Kap-26}{The Transformation of the Finite Equations of an $r$-Term Group into Their Canonical Form}}{\GP{lie-tg-III-de-Kap-26}}{\GP{lie-tg-III-en-Kap-26}}
+\GuideRow{26}{\Go{lie-tg-III-en-Kap-26}{Bringing the Finite Equations of an $r$-Term Group into Their Canonical Form}}{\GP{lie-tg-III-de-Kap-26}}{\GP{lie-tg-III-en-Kap-26}}
 \GuideRow{27}{\Go{lie-tg-III-en-Kap-27}{The Determination of All Transitive $r$-Term Groups of Given Composition}}{\GP{lie-tg-III-de-Kap-27}}{\GP{lie-tg-III-en-Kap-27}}
-\GuideRow{28}{\Go{lie-tg-III-en-Kap-28}{General Considerations on the Composition of $r$-Term Groups}}{\GP{lie-tg-III-de-Kap-28}}{\GP{lie-tg-III-en-Kap-28}}
+\GuideRow{28}{\Go{lie-tg-III-en-Kap-28}{Generalities on the Composition of $r$-Term Groups}}{\GP{lie-tg-III-de-Kap-28}}{\GP{lie-tg-III-en-Kap-28}}
 \GuideRow{29}{\Go{lie-tg-III-en-Kap-29}{The Group-Theoretic Work of Others}}{\GP{lie-tg-III-de-Kap-29}}{\GP{lie-tg-III-en-Kap-29}}
 \medskip\Rule\smallskip
 \GuideRow{}{\Go{lie-tg-III-en-S-816}{Subject index}}{\GP{lie-tg-III-de-S-816}}{\GP{lie-tg-III-en-S-816}}

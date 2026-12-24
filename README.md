@@ -23,7 +23,7 @@ Where a statement needs more than another sign or index, the text stays as it is
 - Volume III, p. 223, Proposition 3 of Chapter 11: the twisted cubics it names admit $`\infty^2`$ similitudes, but only $`\infty^1`$ movements. Only the straight lines remain there.
 - Volume III, pp. 253 f.: the table of § 59 is not complete. The remarks name the missing cases.
 - Volume III, p. 541: the proposition has to name two more groups, number 8 of p. 434 with $`c=-1`$ and number 6 with $`c=0`$. Both are similar to projective groups; the remark on p. 538 gives the substitution.
-- Volume III, p. 697: Theorem 62 needs $`r-m\geqslant2`$, and Proposition 14, on the same page, needs $`n>m`$.
+- Volume III, p. 697: Theorem 62 needs $`r-m\geqslant2`$, and Proposition 14, on the same page, needs $`n\gt m`$.
 - Volume III, p. 802, Proposition 17 of Chapter 29, on groups with rational invariants: the condition, which is Maurer's, is sufficient but not necessary.
 
 ## How far the text was checked

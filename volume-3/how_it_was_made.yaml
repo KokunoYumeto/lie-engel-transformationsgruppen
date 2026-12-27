@@ -1,8 +1,8 @@
 # How this edition was made. Method: https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/METHOD.md
 # Our own instructions are in the public domain (CC0 1.0).
-edition: "Sophus Lie with Friedrich Engel, Theorie der Transformationsgruppen (Theory of Transformation Groups), volume III (1893). AI-transcribed original text with an AI translation into English (24 December 2026)"
-date: "24 December 2026"
-why: "We know of no other English translation of Volumes II and III, while Volume I is free online in the English of Joël Merker. Our own first English was accurate, but often stiff, and it had only his terms, not his notation."
+edition: "Sophus Lie with Friedrich Engel, Theorie der Transformationsgruppen (Theory of Transformation Groups), volume III (1893). AI-transcribed original text with an AI translation into English (26 December 2026)"
+date: "26 December 2026"
+why: "The reader brings all 29 chapters, both indexes and the authors’ corrections together in German and English, with links between corresponding passages. Joël Merker’s Lie Algebras of Holomorphic Vector Fields in Dimensions 1, 2 and 3 (December 2009 draft, Part II, pp. 42 ff.) contains a commented English translation of Chapters 1–4 of Volume III. His French translation covers Chapters 20–23 of Part V (pp. 393–523 of the German volume, arXiv:0910.0801). We learned of his English translation of these chapters after preparing ours from the German. We follow his translation of Volume I (arXiv:1003.3202, Springer, 2015) for terminology and notation. He did not prepare or review this edition."
 what_this_book_taught_us:
   - "Settle the terms before the text is translated. We translated with the words of the older English books on Lie’s groups and afterwards put in the words of Volume I, so that the three volumes read as one work. Such an exchange breaks sentences: the verb, the article or the preposition no longer fits. Lists of neighbouring words did not find that; six readers did."
   - "One German word can need several in English. “Gliedrig” counts the parameters of a group, the equations of a system and the independent functions of a function group. “Ausgezeichnet” is a technical word in one sentence and simple praise in the next. A program can only propose; each place has to be decided with the German beside it."
@@ -66,6 +66,11 @@ steps:
     setting: "effort max"
     date: "24 December 2026"
     cost: "part of a flat subscription"
+  - what: "checked the scope of Merker’s English and French translations and wrote the editorial note before Chapter 1"
+    model: "OpenAI GPT-6.3 Astra"
+    setting: "Codex, reasoning effort max"
+    date: "26 December 2026"
+    cost: "No separate translation API calls. Session cost not measured."
 instructions_translation: |
   (The instruction for GPT-6.2 Sol at reasoning effort max. It was the same in the forty-three requests, 15 for Volume II and 28 for Volume III, but for the sentence that names the volume and for the glossary, which holds the words that occur in the volume; this is the one for Volume III. The words of this glossary are those of the English books on Lie's groups. After the readings the terms were changed to those of Joël Merker's English of Volume I; see the entry terms_and_notation in this file.)
 
@@ -237,6 +242,8 @@ terms_and_notation: |
   TERMS AND NOTATION
 
   Volume I of this work (1888) has been available in English since 2010, in the translation of Joël Merker: Theory of Transformation Groups, by S. Lie and F. Engel (Vol. I, 1888). Modern Presentation and English Translation, arXiv:1003.3202; Springer, 2015. Volumes II and III follow its terms and its notation, so that the three volumes can be read as one work. The sentences are not his. This is a separate translation, made by AI, which he has neither made nor reviewed.
+
+  Joël Merker’s Lie Algebras of Holomorphic Vector Fields in Dimensions 1, 2 and 3 (December 2009 draft, Part II, pp. 42 ff.) contains a commented English translation of Chapters 1–4 of Volume III. His French translation covers Chapters 20–23 of Part V (pp. 393–523 of the German volume, arXiv:0910.0801). We learned of the English draft after preparing this translation. https://www.imo.universite-paris-saclay.fr/~joel.merker/10Pieces/cut-engel-lie.pdf and https://arxiv.org/abs/0910.0801
 
   How it was done. The text was first translated with the words of the English books on Lie's groups (Campbell, Cohen, Eisenhart, Forsyth); those are the words in the glossary of the instruction for the translator. Nineteen readers compared that text with the German. Then a program and one reader put in the words of Volume I, some 2,750 places in Volume II and 7,100 in Volume III, each decided with the German beside it, because one word can have several meanings: "gliedrig" for a group, for a system of equations, for a function group. Six readers then read all sentences this had touched once more.
 
@@ -472,3 +479,5 @@ do_it_yourself: |
   A program puts the formula back where the mark stands. With the translation comes a short list: terms the model had to choose, mistakes it noticed in the original, and places it could not settle. That list is worth reading beside the scan.
 
   If you make something with this, or find a better way, we should like to know: open an issue at https://github.com/KokunoYumeto/modern-latex-manuscripts/issues.
+
+additional_reading: "The Russian edition is cited for readers. Its title page names the translator and editor. For Volume III in Russian see L. A. Frai’s translation, edited by A. V. Bolsinov (2015, ISBN 978-5-4344-0272-9)."

@@ -2,6 +2,8 @@
 
 Volumes II and III of Lie's *Theory of Transformation Groups* (Leipzig: B. G. Teubner, 1890 and 1893), written with Friedrich Engel: the German text and an English translation, made by AI.
 
+**For the phone:** *Theory of Transformation Groups, volume II*: [read](https://kokunoyumeto.github.io/mathematical-classics-epub/books/Lie_Engel_Theory_of_Transformation_Groups_II_original_and_English.epub) (EPUB, 1.6 MB) · [to be read aloud](https://kokunoyumeto.github.io/mathematical-classics-epub/books/Lie_Engel_Theory_of_Transformation_Groups_II_English_to_listen_to.epub); *Theory of Transformation Groups, volume III*: [read](https://kokunoyumeto.github.io/mathematical-classics-epub/books/Lie_Engel_Theory_of_Transformation_Groups_III_original_and_English.epub) (EPUB, 2.2 MB) · [to be read aloud](https://kokunoyumeto.github.io/mathematical-classics-epub/books/Lie_Engel_Theory_of_Transformation_Groups_III_English_to_listen_to.epub) · [all books for the phone](https://kokunoyumeto.github.io/mathematical-classics-epub/)
+
 | Volume | German and English | LaTeX | How it was made | Misprints | Hexagon |
 | --- | --- | --- | --- | --- | --- |
 | **II** (1890): contact transformations, function groups, groups of contact transformations | [PDF](volume-2/Lie_Engel_Transformation_Groups_II_German_and_English.pdf) (845 pages) | [source](volume-2/tex/) | [file](volume-2/how_it_was_made.yaml) | [144](volume-2/misprints.tsv), [10 remarks](volume-2/remarks.tsv) | [2612.04999](https://hexagonmath.org/2612.04999) |

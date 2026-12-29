@@ -13,6 +13,8 @@ Volumes II and III of Lie's *Theory of Transformation Groups* (Leipzig: B. G. Te
 
 The original stands first and the English after it. The contents lead to both languages, a page number of the print in the margin opens the same place in the other language, and the chapters, sections, propositions, theorems, formulas and pages to which the text refers are links. An appendix has a guide to the notation, a German–English glossary with the places in Volume I or in other works, the misprints and remarks, an account of the translation, and the sources.
 
+**The words, side by side.** The glossary of this book is not a list for it alone: [the German words of all our books side by side](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/glossaries/side-by-side/german.md) shows where the same word occurs in several of our books, what each has for it, and why, where they differ. Since 29 December 2026 that table is also the common list from which our translations start: one English word for one meaning, and the authors' own words kept with a note. Where this book has another English word for the same meaning, its next version takes the common one: 14 words (Bahncurve: path curve; Bedingungsgleichung: equation of condition; Bogenelement: element of arc, and others).
+
 ## Misprints, and places where more is at stake
 
 The German keeps the misprints of the print, and the English has what is meant. A small circle marks such a place in both and leads to the list, which gives the reason wherever it is not plain. The corrections that Lie and Engel printed themselves are carried out in the English.
